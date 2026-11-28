@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-11-28",
+    "titulo": "Homem de 57 anos é encontrado morto dentro de carro em lagoa em MG - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUxBdDVjYWhqS25xNEh1dkpTYlNyUHFieWl6MWdWcVd1VXh3TmtYX3g3WndOSHg0eGQ4bjQycE41MnFDMkVtVm5xRy1IWUZRWU9ac0dpS2dVOHVteTBkb2xpOFh5VGVFOHF3SVduSGdsUEpFNzk0UjdpZHFMZzNRc0VhY3hnLUxtOGJYeWV6VDE3UFRxQkxLaG92S2FJa0VmZVFUNTBkdDV6UQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.91982,
+    "lng": -43.94724,
+    "hora": "Há 50 min",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-11-28",
+    "titulo": "Colisão contra muro em Arcos deixa um morto e dois feridos na madrugada deste sábado - Portal Arcos",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdjJ0WWN3cDlFRy1FalZMazNCYUJqNWdlVWtvbzNjcl9FcFJFZEdvSXhKd2FHMzl2S210ZWdPWHpfZ2JMYnNId1U1cFB4bHVwTW5udjhPZkNNSXFzbmgycUpmSFdfYnF1QzNTdzVfcGZibloxa25maGtqOGttekY4aUhMdDQ1NkoyOXlIdzdydUp6ZmM5Sk4ydkZlRTFBR3lvcFJ0QWtPNFJtZnNuZDdjcERMdzE4NWRoUHRtR0NnSFFzTDZaTm1NNA?oc=5",
+    "local": "Arcos",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.28492,
+    "lng": -45.53976,
+    "hora": "Há 9h",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-10-12",
+    "titulo": "Incêndio em galpão de insumos agrícolas mobiliza Bombeiros por mais de 12 horas - Impactto News",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0x4RzRmazlOdTJPVTd3aXFheTVSZXVINnBnVVE5SjdzNXE3RnZfbVlDbEtuTTFnMUtYNi01Z3phb0xxVU9HMlBEM3RZVlIxZkc3TEN1M2pJYnNZUWhXMXRSXzRuOEFxa1pCVjV0Y2dOYkpZLV85cHNQLWc3SHpEcnppa09wQ2tacDdfeHNxWVhWT2J0cTlEcElSb2NSYmdWSVNXcjZvTHhibFJhZ3B2Uy0wWXprQThaYUxfaXZDR1c?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92402,
+    "lng": -43.94488,
+    "hora": "12/10 04:00",
+    "recente": false
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-09-03",
+    "titulo": "Com drone, bombeiros encontram rochas que ameaçam casas em cidade mineira - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFIzaXl4MTRHMHJQTmlZdERKUVZCQ2ZrNDE0QUZSTW11M0ZCRTJhbEREV3NZMmxzdVlJZVZRRnp3MHE1cU9fd1FRbGs5WmZJeVc4dVVxbFJvT2xFU0ZLLXkxUWIwaldUOFhrazlTWVFaYU9RSy1lN1FZT3ViM3F6VHlPdWVEOGJvX3QtcmJtdklNSGNzckhweWd4UWlqVkVJVmVndXY3eHpJSWFfUEx3UTB3?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92421,
+    "lng": -43.94556,
+    "hora": "03/09 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-07-17",
     "titulo": "MG registra mais de 30 incêndios em vegetação por dia; Corpo de Bombeiros alerta para riscos na estiagem - G1",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZDhCX1JyN3NvNl9QX211bUhiT05IcTZZeGZUa3d2NnQ0VzdCRjFrSnhDYTdURmdfUGF2eTJQNDUxWkhKX2xBREhSMEVJbTBXcDNOUi00MzFwbDJ0dm1pbkJaZk9xbEo0NUJXSVJjeUFncXN4SVRjS25vRkJQbThOV19DQnVVVEdfRWxydjg4d3NyRW5OR3I2U0owaTE2MkRsUlBpV3dRWjU0ZHFWQ1gxVUt4elc4YzhXMm8zN3JLN1A3cTRWUDZJY0JFbVp2MEFPYmNKTWhqRmhqNXlhbzUySzhYWTZxV29CMjhfM3lR0gH8AUFVX3lxTE9IbGQ0eVF5LVJFdTAtY003anN3RHlmUlVkRFdOMUo4X25wX3hDaXdLVjNTeEVHajczamtwUFM2THp4UmRNUnlZUzM5MkY5NWFsUGVBeVdWeWxGMGpmNHpMUmswYlYzb2ZxQ08tY2M1ZEMtWlM1dndCTUlHbHd4Mmt1b0FZcmxJTUFLQjJrVlZzMWJCTWtsLUxvenFHbkwwb2ViN1RCdC04M2haRm16czdHdS1pODZoQnpLNW9zam9hUGM3S0cxT0xyZjExOWRqYUxrc3QxVkxjY0IxblFTWHh0S3dYTm1EdlJ1UmJKbmQyRG9HWlVseHNhQ3pJcg?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -19.92258,
     "lng": -43.94362,
     "hora": "18/08 04:00",
-    "recente": false
-  },
-  {
-    "id": 463,
-    "data_dia": "2025-08-27",
-    "titulo": "192 ou 193? Diferenças entre Samu e Bombeiros vão além do telefone e da cor dos veículos - G1",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTEpoMS1wWG5EbkhHdWlid0d4TTM3WmRFMEJqQ1UwM19jUnY1QXZQckU3Q0RhMU9XMXgwYjU4aENKM21jb21EdW1xS0RJMlV6ckJpc25vWkU1aVE4OXpJNExqU2dHUjlZUWJMZXVOSVBKd0xiaUtESERLSy16UzZkcEt1aHR6Szh0a0NuN3pER05sYVg3YklQNGVXS19wX0p1cnJqTnlsQmtuZW4xbFpXTnZxMTVKVG9fSlNJbnZ4dWU4TWFkUUlycGh0LWd5OXkta1BsUUpVVmkxVWlpWUVCNFFsVGt3RktL0gH3AUFVX3lxTFB1cnZRQnpNNHhMckQwUVg5MXAxemRjajNPTnUwMnpPUWZTcGRvSkpNX3RFWldha3NOc01xTEN0UXdITTBkX3pSOTJvLW1MQWJwTGIxcEVodzdOcFZCV2d6Z3djRnNXRENjOTFCcVJ3VVlFSloyQ25KeVVvTWE3Ynp3MGVDMnJwRUwzWTNYOW1FemhtUFl3NGQ3T3V2WFFzN0VFNFZraVFEZTlabmI3Z2dBUm5xb1FOT2o3MDRLOGNYbFBXWXF1VEVMUDQtRTlEeWtNYzRaekJlUWpvcTNIbkgza2dta2h4WVhJY1RRWURfZ1BpRVFULVk?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92475,
-    "lng": -43.94665,
-    "hora": "27/08 04:00",
-    "recente": false
-  },
-  {
-    "id": 464,
-    "data_dia": "2026-10-23",
-    "titulo": "Incêndio em padaria deixa uma pessoa ferida no Centro de Divinópolis - Portal Gerais",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGd6SEttZ2FvY3hKNGltXzZJMWxBQTJja2JGQUU4eV83QzRBWC1HMUp2YS12ZjVNZEp5YUZyYi1DTlR2blV3dDMzZjVRUkVyR0RBQ2JRQXB0cm1Oc0xVWDhGOTdydkdPUGFFYnhPa1dtZ29vYTRUanhZTFJKRGpUWlRYRlhYMEFtZmhNc0d0OU5tTklDU29xM0dB?oc=5",
-    "local": "Divinópolis",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -20.15783,
-    "lng": -44.8741,
-    "hora": "23/10 12:09",
-    "recente": false
-  },
-  {
-    "id": 465,
-    "data_dia": "2026-10-24",
-    "titulo": "Fiat Palio pega fogo em posto de João Monlevade, em Minas Gerais - Plox",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGcGI3SldULVQtRWZxX0hoZk9lQ2xtbVhGTDAycFM0d3VuRFZkbDNDdkhQSkRXWGUzZzhsN09OaEswWGVob2pZMjBRY2had05BSXdPZEI4VDY0V0N0TFV5TXJfdUNSWmpWRkh3N2Z1b3Ria3F1V3RkcXBwRDJQODQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92166,
-    "lng": -43.94725,
-    "hora": "Há 22h",
-    "recente": false
-  },
-  {
-    "id": 466,
-    "data_dia": "2026-10-23",
-    "titulo": "Acidente na BR-040: Passageiro que estava preso no segundo andar do ônibus é resgatado pelos bombeiros - Lafaiete Agora",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzJMUlJvNmpIQS11S0lhdWdEOV85Z09uWGFaY3UtV0VHQXljSUFlMGZ0RHgtR1d4NGt4clJWVTFaUFRDLXBQalJpeG81VjhHSi1OWHljaFNIUXVWWW1sMTRoTUstNGJ2UXQyRHR6a2tiX2s4YU11WG1DbmpmZUsyVGkwX3BVVkVNRVMtbTlBN051dHpJWTRFbGJta1R6cldpay1tWFZ4WXR0c0lVa3BCaEh0TUJOTF9PS3IyM0p1T2tsTEFpa2taeXRtTE5nTGtiZTZzaF9TZTBZdw?oc=5",
-    "local": "Trecho BR-040",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -17.19798,
-    "lng": -46.90886,
-    "hora": "23/10 15:31",
     "recente": false
   }
 ]
