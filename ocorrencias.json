@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2021-12-25",
+    "titulo": "Bombeiros de MG são enviados para ajudar nas buscas e salvamentos de atingidos pelas chuvas na Bahia - G1",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYm5GaVpjNUI5c05RZzNRMEx0QWxYUy1vR3YwYW1YaVFNS3o2SVNDV0VwNXFrX0JaQTZzLU9FNW1OSVhSZ3Q5c3lseG53TUU4MWhBN04zMjFaVkJOb1lKcHN3Sm83RUt1d2N6U2NHWERleThPVGlyWVVFNDU1RWtpR09rVDRmXzBsME9iWkVDbXJYNVhWOW5ael96VFlNS29hNXdRUThoaDVGY0tvV3ZjalRvc0F6ZGlvVXdDSjhEZVdzcXJXRHJSeWhzVzRudW5GdWpXYXk4NVVKdnY0b2hMUmd3TV8yXzNJVDFGNkxPN1VkclhV0gGDAkFVX3lxTE9SUmZ0OEZQNVRaY1NQYWpmcmh3MDFwclBXZndJYklwaER2TjJ5d09jZVhSMC1ZYTAxZXlINWlHV1RLSElSckNFVWZzNVpyWE10dEV2bzlOVnVfeXA4QlUtQjV6MFNyaTE0RkM0SU82Tk82MTRNREwyN2ZrWHI0Ni1mRV80WE1yS3c5MW1uWnhVQXRpZG05SnJFLTQ5aS1kckJZNThRQUhRQ1RRaW83WTVqTVJDamZXbVRPeUVsUVlmVEh4RmdpWkwxU1pfQ3NjOEVCeVVhNUpUNU5ZdTBmMHBRVTcyclBmWGx4dmI2ZnJFbWw0b0JYTWRNTW9BVDB3MnU5R28?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92335,
+    "lng": -43.94806,
+    "hora": "25/12 05:00",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-11-29",
+    "titulo": "Incêndio destrói Chevrolet Kadett em Lagoa da Prata - Últimas Notícias",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3VyS2pyc3ZJUmF5R2NfaF9zNlp3dXROTjJ6OU9fUjdwWUQyeFpPVU5QVFczb0NfYWVyMFVzX3Uyei1qWVpiUk11TWFXblhUejRqeDdvT1BVT3dFQVd2bTBFc2swOWU2bDRpQnBDNFZZazNDS3R1U0MxQlpzcjNCdTBGSkYweGd0elVaTThGdUM3YjhjWkE?oc=5",
+    "local": "Lagoa",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -20.97869,
+    "lng": -45.5066,
+    "hora": "Há 9h",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-11-29",
+    "titulo": "Motociclista fica ferido após atropelar pedestre em Araxá/MG - TV KZ",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDFxMTdaREpVMkpoMXhCUnA2dk5jRG1qUjRBVjJSc1BzWlpiRklWVFpON0JhUkY4R3E3SEs2MFNMeUxYQWVvT1pMOUFuM19nOHVQY3lsdkwtQkJrOTFyX3FFaENzX241bWVVYk82eENJcTZPV1I3cmxxVExMc0ExWFpJZUVKeTlGcXFFTVRfcmwyaFVTNC1nOFZvd0NNY3JVdmM1ci1R?oc=5",
+    "local": "Araxá",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.6036,
+    "lng": -46.93905,
+    "hora": "Há 10h",
+    "recente": false
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-11-28",
+    "titulo": "Incêndio atinge distribuidora em Contagem e destrói materiais armazenados - ncnews.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzByWGRvUEdYZ3RVZlVnTERxN3UyYmpDSS14NEZrLTVkVXdRY05jSmN6ZFp0cElUSlJ4NG90OTJ1czRBdjFmdkV1dkFvSHY5RDROYk9EQ3V6T2NqZkw3WkZJY2llN0ZIb2FjVThyVWJBczQtY3cxdC05bWgzT2NtWWtHZmdfY3EzZ3liREdUa0dYZHhmOXp1dzJHWjBGS0lHdHhhOGZHZ3l4OFU?oc=5",
+    "local": "Contagem",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.91091,
+    "lng": -44.08592,
+    "hora": "Há 21h",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-11-29",
     "titulo": "Chuva forte neste fim de semana mobiliza Bombeiros em resgate em Poços de Caldas e Juiz de Fora - Impactto News",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTNXT1FwaXAzZUtqQjI4VzJ1QTBoSU5CNHFuQjNKeGRrZ0dFcFdVaVFNRHlBQVFZY0I4QU1wSVhqbGI0SWtwbWppUnZ2dzYybE9FamYzNHhCTGFDZzJ1MUhmQjM0dEVxdUprUkw1T2kzUUtVVi1yS05RbEVpU0pTTTBNUEFibFZ1bk4xaUVpSDg2RnRZSGFSR3lsRG5aMkxvVTlhSkg1LW5Hcmh1SXhEdjFzQklLQUQ5a3lLa0RQZ294V0VPLXdqV0xvQkZfREY4R1YyNjhn?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -19.92012,
     "lng": -43.94705,
     "hora": "Há 8h",
-    "recente": false
-  },
-  {
-    "id": 480,
-    "data_dia": "2026-10-26",
-    "titulo": "Homem morre após ficar preso em máquina de triturar gelo em Santa Luzia - BHAZ",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0NCbTZlTUFpajd2U1dVSGhDR3hLMWItS1duUlIwcUV5aEpqLTVxVmY2N2g0WU5PUVVpaHJqeTd6X0hpa1FNek5Xd0pMaUE1NWtUQ20tV2VZSy0tSGdTaUYwWG53MEwtLUxaMmRFdU1qVGs4VzFTOXYteVN4ZjVGMV94WWtHYTFpektNZmZPZUF0Tkh1MVlodFpyeUlScE5mN2xjd2s2bmJldHlmUlZrclk3eFo?oc=5",
-    "local": "Santa Luzia",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.771,
-    "lng": -43.84758,
-    "hora": "Há 8h",
-    "recente": false
-  },
-  {
-    "id": 481,
-    "data_dia": "2015-09-29",
-    "titulo": "Bombeiros combatem incêndio na Prefeitura de Santa Luzia pelo 5º dia - G1",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3drVVpGYTMyU0VWT05NRmhRSElFNjFPNnNaWkRXanRUUEFlZ28tRjZCWFNtU2pNcDJZMkFUYUJiRGFkMzZ1akNIYldJWFBOa01ZRmcxR2NwcHEwTnFEUEw2eV80Z1RVbTZyUGJBQUpXa3dEWUp1YlpBSHFlT3A3aTJZTXFJcU1kYUw2TkxRQWJ3R3dsMk93bTdmOFFfcVZZZFB6UDFnNjktYldTRUY0S2FOMmw0aXN6SWZuUUtXNA?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92568,
-    "lng": -43.9455,
-    "hora": "29/09 04:00",
-    "recente": false
-  },
-  {
-    "id": 482,
-    "data_dia": "2020-12-04",
-    "titulo": "Ônibus cai de viaduto na BR-381 em João Monlevade; segundo bombeiros, há 17 mortos - G1",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNC1leU42NmIwMVNETEctV09SN2Z0aHdjZGlucThiR1YxS1ZNNjNuRWlMdlZDLVdBYjBsSjd6LTlITWRuazdvYUN3Z1dDQ29tT1hJb0pNVnJZWElnVGRWU1RmT2paMGFtaDVhMVpaMWhMS3VxUEJibndOQ0lnM1E5MFlfTlJJZ3J5d1I1QTZISVVYSXBvakxsVVpDR1BuMjBIUFFF0gGyAUFVX3lxTE1nM2Z3dGlLQzBvRjE2a2hWMlJQVnpHaWpJdXIxRTFoY0U4TFROR2g4bUVPYzVEdTFQNEJ4dWRPQnVORVlBZzJJN0RrY1lTZHl3MEN4VjF1al9WNEhYUjhmbjd2bGNEdURmMmZ3a3lOR1J1MW1VbG9FWmVmeUtjMk5iODBMV3NKY1FURktka3JZWi1uM215cXhMUkZxazU1U0tFUkctNG0zRWdiOWZVQlRfaGc?oc=5",
-    "local": "BR-381 • João Monlevade",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.85244,
-    "lng": -43.15377,
-    "hora": "04/12 05:00",
-    "recente": false
-  },
-  {
-    "id": 483,
-    "data_dia": "2026-10-26",
-    "titulo": "Incêndio mata seis filhotes de gatos e interdita casa em Madre de Deus de Minas - Correio da Cidade",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnplVlNONGxBSVUwbE80aHNWanJIYnRWVkw4bUxUOUJya1ItSFNhRFA0MjRPeUhoeWZDdzdCX1llRTVsTG1qUUk4UFBSTzR6RExpMElqc1RZRXdrMi03OWt2alZqbFVuUm96ZVFsTGpzN2E0OVBxNG5QWUx0QUV5c3c4N3dqUWtmeG9PbTR2R05NU2VhU1NWMU5PTlg3V1pRU0xJZU01SV9lRC1NTnEzeW1OYThqMnRuU21fVlVpSVdnc19ZNGNQNW5ob0VhalR1?oc=5",
-    "local": "Madre",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -21.48039,
-    "lng": -44.3269,
-    "hora": "Há 4h",
     "recente": false
   }
 ]
