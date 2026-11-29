@@ -1,6 +1,32 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-11-29",
+    "titulo": "Chuva forte neste fim de semana mobiliza Bombeiros em resgate em Poços de Caldas e Juiz de Fora - Impactto News",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTNXT1FwaXAzZUtqQjI4VzJ1QTBoSU5CNHFuQjNKeGRrZ0dFcFdVaVFNRHlBQVFZY0I4QU1wSVhqbGI0SWtwbWppUnZ2dzYybE9FamYzNHhCTGFDZzJ1MUhmQjM0dEVxdUprUkw1T2kzUUtVVi1yS05RbEVpU0pTTTBNUEFibFZ1bk4xaUVpSDg2RnRZSGFSR3lsRG5aMkxvVTlhSkg1LW5Hcmh1SXhEdjFzQklLQUQ5a3lLa0RQZ294V0VPLXdqV0xvQkZfREY4R1YyNjhn?oc=5",
+    "local": "Juiz de Fora",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -21.76354,
+    "lng": -43.34919,
+    "hora": "Há 29 min",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-06-26",
+    "titulo": "Bombeiros de Minas integram força-tarefa em operação de busca e salvamento na Venezuela - Diário de Uberlândia",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS2Z4RmxBNnBaNEdZZHBTS01qSkVtdlZ6cEtIRE10N1N0ck55V0xhRTROd0xSa1hfSXZmSXJ1TVMxTm54bUM2LUR0akxzZ1lFZlFaVHpCTkVjT0ExQkZHcTFjOU5sVEhZZVpTWGQ4VG9MNE81Slp4czNDUU1qQUpBclYtWjgzdmJJcFQ3UHl3cENMVG5BMWNqNURhN2hSVktXRFkwVkhrdzBmcmFoWno2bDJxR1ZJZHpMLUtqQ1l0d3hRRmVYZnlENXB4SQ?oc=5",
+    "local": "Uberlândia",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -18.91636,
+    "lng": -48.27542,
+    "hora": "26/06 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2020-11-30",
     "titulo": "Bombeiros alertam para sinais de desabamento no período chuvoso - Agência Minas",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0ZRTFppc25YU0MxN2VJcFh2S1lEYUJra2RCUFV3TGNMWXdfbU52NVZZenluT0RpMTlSR3Z0MVZWVm40VXZ5eklNOHBxMlk4Tzgtc3Y3cTJfd2dWOVo3ZzJUVUdMUmdNdTVkMFpsTGk4NzFJejk3eF9WUUFOelphNVpRSDg3ZTZtYzhNd210WFRTRzNLd0FveWJxMzBqTFBFYU5CSFF0R1JmN3c5TllZTzlUVQ?oc=5",
@@ -6472,31 +6498,5 @@
     "lng": -44.3269,
     "hora": "Há 4h",
     "recente": false
-  },
-  {
-    "id": 484,
-    "data_dia": "2026-10-25",
-    "titulo": "Incêndio destrói dois cômodos de apartamento no bairro São Lucas, em Belo Horizonte, e bombeiros resgatam dois gatos - BH 24 Horas",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQXpGUTJVNExpeHFZdkFibThGMDI5MXZxTVNpS2tqVWM4Q3Y1cXVFVFBfcFBDSEZBSEJDQW5oX2ZzSWlxWHljNVdOUFlqbTZWTHQtYTYwM1BUb1hnTl9ENjFxZ1Yyek1kVkhCYUFfZm5mX25XWFRDRThjV2NOUmVjVkNwNWk2UUxscWdzRy1UcTFRZXJ4VExESGpkMi1wRVA0SkdjdzlGbDVXRVJRTUNVRzg4ZE9jODc1S05yd1ZJVkE2TVNNLV85S3hYRWQ3NTJUMFdwcFZlVjVWTlNMRHNOQmlIYVZRR1d3?oc=5",
-    "local": "Belo Horizonte",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92406,
-    "lng": -43.94683,
-    "hora": "25/10 19:34",
-    "recente": false
-  },
-  {
-    "id": 476,
-    "data_dia": "2026-10-26",
-    "titulo": "MG: caminhão tomba na BR-262 e derrama 15 mil litros de óleo vegetal - Rádio Itatiaia",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVg0Q3ZyZTR3MHBMYWNKaW5nUWh1eVFBb0sxTEloMGFwcW9ENGtPajdPYkR2djVIWUE4bXBxT0F4UFAxUzRDSXEwREJ0MHhPcmFubi1sSGVuSzdHWTVIU2VDN2NPT3JOZmtuX0R6OFY5dUJqWEJ0cTFiME5YVWQ4UFRScFVTMi0wSUFpV3RxeU1OemNTa3VldUhHTFFhSDJiNHRGTjBvSlQzZlJqZ1pEQlRQdmw?oc=5",
-    "local": "Trecho BR-262",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.89299,
-    "lng": -43.9762,
-    "hora": "Há 2h",
-    "recente": true
   }
 ]
