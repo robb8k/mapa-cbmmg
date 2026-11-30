@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-05-04",
+    "titulo": "Acidente de avião mata dois e fere três em Belo Horizonte - Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHdkMF9OS2FfVGViZlEwUFBQcVhnM1lRQ1RtU3JVbGs2d3QtY2k4THNIT2tSQW9kc2hGaTJZZHY1VWE1dTBnQWo1REp3M1hRbElydEFfaGhhRmwyaC0xdl9GcUNjaFpmeGtGeTNCWG1mRkFiYVJVSlVIN1lLRTRiVXctWUhvbENpX09oMWhGMmptUVp4NXVKSk9ZYlJwekhCeE14aFd6MTNld1pSQjloczBjTzhkNmNjQ0lIYXB5LUFCTEFTSDhLSlBwb0k?oc=5",
+    "local": "Belo Horizonte",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.9206,
+    "lng": -43.9422,
+    "hora": "04/05 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2015-09-29",
     "titulo": "Bombeiros combatem incêndio na Prefeitura de Santa Luzia pelo 5º dia - G1",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3drVVpGYTMyU0VWT05NRmhRSElFNjFPNnNaWkRXanRUUEFlZ28tRjZCWFNtU2pNcDJZMkFUYUJiRGFkMzZ1akNIYldJWFBOa01ZRmcxR2NwcHEwTnFEUEw2eV80Z1RVbTZyUGJBQUpXa3dEWUp1YlpBSHFlT3A3aTJZTXFJcU1kYUw2TkxRQWJ3R3dsMk93bTdmOFFfcVZZZFB6UDFnNjktYldTRUY0S2FOMmw0aXN6SWZuUUtXNA?oc=5",
@@ -6484,19 +6497,6 @@
     "lat": -19.8639,
     "lng": -47.44745,
     "hora": "Há 7h",
-    "recente": false
-  },
-  {
-    "id": 486,
-    "data_dia": "2026-10-26",
-    "titulo": "Acidente entre carro e moto mobiliza bombeiros em Alfenas - TV Alterosa",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEVsWXlzMmhEcWFTNXZQMlBiNTZXTXFDbWlIbWw3Q2RkS1p0WlplcHRWVTZNM3FrU0YtazEteEQ4X1RkOGpOYUZhWG90VXlwVi1McGpORzd5ZEtZa2dkTnhBWTBYdzc5S05TU2lLTlhpVWhmbDFoYmNMekJIMTMwS2pVZ3p1MHJvZWFlVmlva09mLVpaSGlLRXZkVkV3eTg3RXdoUzVvMGNsWWpzRncyQVdOX3dWTS1BU01GYzVDZl84MWVK?oc=5",
-    "local": "Alfenas",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -21.42674,
-    "lng": -45.94879,
-    "hora": "Há 11h",
     "recente": false
   }
 ]
