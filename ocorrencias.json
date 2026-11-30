@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2015-09-29",
+    "titulo": "Bombeiros combatem incêndio na Prefeitura de Santa Luzia pelo 5º dia - G1",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3drVVpGYTMyU0VWT05NRmhRSElFNjFPNnNaWkRXanRUUEFlZ28tRjZCWFNtU2pNcDJZMkFUYUJiRGFkMzZ1akNIYldJWFBOa01ZRmcxR2NwcHEwTnFEUEw2eV80Z1RVbTZyUGJBQUpXa3dEWUp1YlpBSHFlT3A3aTJZTXFJcU1kYUw2TkxRQWJ3R3dsMk93bTdmOFFfcVZZZFB6UDFnNjktYldTRUY0S2FOMmw0aXN6SWZuUUtXNA?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.9255,
+    "lng": -43.94511,
+    "hora": "29/09 04:00",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-11-29",
+    "titulo": "Temporal causa desabamento, alagamentos e resgates de moradores em Juiz de Fora - BH 24 Horas",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3JzdmJxTFdmOXZ5NGlHRWg1eGtpTFlsaHFqbkVKLWxnTzdUUjlJU0hKQWdWNVJzSTdSME5TbWlNUGZxckZnbDhlOXAyLTd2VHNjMnRWMzdtZV9YWndqVnROcEM2QXpzZkgxWnQ0ZlJ5dDdVSDdta2NLcnk1NDhOa3AtZk1kUkgzQXpBekFfcTJTcW5HcnNkd0Zlb1ctTGR1RlczelhidUsxUGRiRW5FZ2M0S2lIUkx2?oc=5",
+    "local": "Juiz de Fora",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -21.76363,
+    "lng": -43.34847,
+    "hora": "Há 2h",
+    "recente": true
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-11-29",
+    "titulo": "Homem morre após carro cair em lagoa na zona rural de Sardoá, em Minas Gerais - BH 24 Horas",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0Rkd2pONXM4SWJIRWV1ZEtCRnppOWRtWXBHczZtdlhJeVBaVThMRzhaVkN3dmV6eFctc293amFXNnhhcFVsZEdUNGkwOEk5YW9XaEh1MExPUHh5c1lDZUNDSnVYU29ZVFB4aUtEaW4tNXVlY0xYX1hUNGgzdEItdmNCQzYyQWhHUGJfMEhRc0N2WnBfVVJLZGZDWDBWb0hKTi10TWx1dE9DTk9udjlHbGlVOWxpUQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.91989,
+    "lng": -43.94717,
+    "hora": "Há 3h",
+    "recente": true
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-11-29",
+    "titulo": "Colisão entre duas motocicletas deixa homem ferido em Formiga - Portal MPA",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDJaSHMwdUtlTzNfRm5xM0QxdlZ4bERsTTJOclhuZktlQmxFcWw1VWxoa25qZHJMemVzalRrM3NsN3dvel9GWHpRb3ZSTGVNbUgyVVJlUXZsS3RZTWs2UDMyVmhFVGhhRlh4VEVOUUhzR09xWnV2TlJtOV9FSWt6Umg2YWJEc1Y3SjM1VzhsdFAzYUFJdEVueXVPeUZkS19rS0g0?oc=5",
+    "local": "Formiga",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.46375,
+    "lng": -45.42879,
+    "hora": "Há 14h",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2021-12-25",
     "titulo": "Bombeiros de MG são enviados para ajudar nas buscas e salvamentos de atingidos pelas chuvas na Bahia - G1",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYm5GaVpjNUI5c05RZzNRMEx0QWxYUy1vR3YwYW1YaVFNS3o2SVNDV0VwNXFrX0JaQTZzLU9FNW1OSVhSZ3Q5c3lseG53TUU4MWhBN04zMjFaVkJOb1lKcHN3Sm83RUt1d2N6U2NHWERleThPVGlyWVVFNDU1RWtpR09rVDRmXzBsME9iWkVDbXJYNVhWOW5ael96VFlNS29hNXdRUThoaDVGY0tvV3ZjalRvc0F6ZGlvVXdDSjhEZVdzcXJXRHJSeWhzVzRudW5GdWpXYXk4NVVKdnY0b2hMUmd3TV8yXzNJVDFGNkxPN1VkclhV0gGDAkFVX3lxTE9SUmZ0OEZQNVRaY1NQYWpmcmh3MDFwclBXZndJYklwaER2TjJ5d09jZVhSMC1ZYTAxZXlINWlHV1RLSElSckNFVWZzNVpyWE10dEV2bzlOVnVfeXA4QlUtQjV6MFNyaTE0RkM0SU82Tk82MTRNREwyN2ZrWHI0Ni1mRV80WE1yS3c5MW1uWnhVQXRpZG05SnJFLTQ5aS1kckJZNThRQUhRQ1RRaW83WTVqTVJDamZXbVRPeUVsUVlmVEh4RmdpWkwxU1pfQ3NjOEVCeVVhNUpUNU5ZdTBmMHBRVTcyclBmWGx4dmI2ZnJFbWw0b0JYTWRNTW9BVDB3MnU5R28?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -21.42674,
     "lng": -45.94879,
     "hora": "Há 11h",
-    "recente": false
-  },
-  {
-    "id": 487,
-    "data_dia": "2026-10-26",
-    "titulo": "Ônibus pega fogo e fica destruído, em São Gotardo; bombeiros de Campos Altos apagam as chamas - TV KZ",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRkIzcU9ZMGg0RmZVRlFlamVjSG1lT3hnRE11N0NPYVdPVkxqUFV2ZnpjemQ1bm93MDhjcVNtaG80U1RMS1cyS2hoZmFIY0Y4a3d2Mk5pWHV5ZzFDSkJURFVaMUh3RmltcmNLZTYzWmpsNjhZWG5JdktIcmtMTWNUZkYydjhHYnNpVGNjRElaY1p4Wmk5UktVTTIySTJqN3lKbC1NZ1pzcUpleFlucFVVamFjdGFwWTljRmpPQnE1aGhaaHUxQ3dJaG93WGo1VG5JUDdXcy1NVHVzYUE?oc=5",
-    "local": "São Gotardo",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.31486,
-    "lng": -46.04632,
-    "hora": "Há 16h",
-    "recente": false
-  },
-  {
-    "id": 488,
-    "data_dia": "2026-10-26",
-    "titulo": "Trabalhador de 35 anos morre após ficar preso em máquina de triturar gelo na Grande BH - Plox",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGIwSm5zWXc0am9ULWNKUVdaOFotY19GRTdDMjd6ZUtEYUtpS21JTG90V0ZDcmxySGtFSzllWkdwMjZMVFJHVTd3djBmN3h1S1lhWF9Ud3BuaDFWV21Db0NqUDNUdG9mbmY0c1c1VWk1WEFPTU5PS25CTGFJaGVNdFdCTzhCeXFhcGJ2U29zSVk2VEph?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92309,
-    "lng": -43.94497,
-    "hora": "Há 11h",
-    "recente": false
-  },
-  {
-    "id": 478,
-    "data_dia": "2026-10-26",
-    "titulo": "Fogo atinge pavimento superior de casa em Pouso Alegre, mas bombeiros evitam que chamas se espalhem - Jornal Gazeta de Varginha",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOEFDTTd4OGctRDEwWGVXQXVjTTgzeGhhWVZOT0JQbjhZRl9LRUxOZ2RNbW1TeVhIZVVlTDl6LUFGbW5zZ1FqVzlGWE1IT25hVDRwMUYyYU84ZF9RNUg3WGlLTXV5bE1DYU1xTWVrUlgta1FwVmRmcDBaUDZZb0NpN1o2QnhuMFRPdXRrZW42RnFnVWpqU0FpN3ZleHg2TjJZVTdtYzE4RXJRaHdSUjc2cVJvUEFQWS1TUk9YUDBVYTFkd1JnVEgwY0FfWXZqY3ZrdkxQRWFB?oc=5",
-    "local": "Pouso Alegre",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -22.23148,
-    "lng": -45.92995,
-    "hora": "Há 6h",
-    "recente": false
-  },
-  {
-    "id": 479,
-    "data_dia": "2026-10-26",
-    "titulo": "Adolescente desaparece no Rio Grande após acidente de jet ski entre Rifaina e Sacramento - Paranaíba Mais",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTS0wUHVFX1lhM0VIQ0cwN3NhdFhLeXRsQjlsbWVpS3FOUHQ2QVhpWlpYNXBqV1FSUzR1SzJrSWpZXy1PZnBjRDU1dnJwSmstVzU3YmZDYjYzWXhGdUkwbGI0NlBvOFk4YVcxQkVIQng0YVFrakZrcGNWTlA3YVNsM3E4dnpqVkhRTGJlSmNibnVpQXZWbU4tclFVUE90QmhlRUhKVXN2LVZ3b2c4VGt5MnRIR0FjRDZtUkNhUmw3QnNUUWU0NGNZ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.92012,
-    "lng": -43.94705,
-    "hora": "Há 8h",
     "recente": false
   }
 ]
