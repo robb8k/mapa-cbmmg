@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-08",
+    "titulo": "Incêndio causa estragos em residência e mobiliza bombeiros em Arcos - Tapiraí TV",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGpqaV9HRmJnOFBxZ2x2dXBLYkZVWjQ4QXBjbmFQU1FYRzRBZXZBQkI2RV9WbE1NMGI2MGRscmI5bktZTkNCckdLNHFzcV9qRmJzMzRydTNWajhqRVZYbXR5Mk15cUJVblFGY1M5VlI1NFNfRFRIRVg3M3I3dno4eHhPMXpKY1BLVW1aa1RkTnVWRGE1RWYyVU8wUFNHNFY5emYxNGhWWV9ZWnEzY3Z5WmFB?oc=5",
+    "local": "Arcos",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -20.2806,
+    "lng": -45.53919,
+    "hora": "Há 9h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-03",
+    "titulo": "Veja imagens de incêndio de grandes proporções em área hospitalar de BH. - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGVGaWpFNThNVUNnOUt0S1N4dGI4bjcxOTdOMU5vaFE3eEVQWEFRXzNWbkYxUk0tVW5wQlpNOFN3Q0tBc3VUckpFNVBOUTFWeGd2QUlsV0MtN0stbVVUaUlvX3UtN0d6djBIUldjZzRRMVEtZ2lYZk10QTAyRXEtY25ST0IwWWJIQU9wcFZabXBLYjI0RW40V09nY2NjS0d2T3RjeHdSbXNyUTNKal84Tg?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92093,
+    "lng": -43.944,
+    "hora": "03/12 14:12",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-08-29",
+    "titulo": "Bombeiros ainda atuam em incêndio no bairro Rio Branco, em BH - G1",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3BDQnVPT3RpQl9vdlpzOHdHcVJzQnZFRk9CSzJqeFBodVZnWVpHSkU3WWtDNHhUV2VpUXdWMkZwaV9QSVVNakJKdjZoZnlaSWpoYnhSQWY3SzlUb3ZIR3JMNDBMeUN4U3VraW4xZ2MtTlBVbFRmeHV0VWF0cl9NdXNLYkx6U1U2dVJjUTZXX2dPTUtTNHJxRmpVLWVDcnJHNUZEYVRUdWtOWEZmTVdVMThrUVA4TW1jcENUalA5ONIBzgFBVV95cUxQaldJMmhPX2NKMG5vNUtkZDVlTDhyX3poYlBIOXVMVnlPMWJpSy1oNzNIOXlBbnJabDdMYmhIVWxjU25tdlVSTFBseGtYYkQyYWFpLUhxMTIwTUwtcGhKbXg5QWtjeW5sLUhkRGt3UURkcHg4cnA1OHdtWFpLRDZZR1R6a2ZxTjdNNWVLV0dad21OYWttNTNfY3d5bHhtX1o2bld1MktQd3BJTTg2cXVfLVExM0JCYTVxcjlmWGxRcTdrbGFENVhlMW1ZaFNpQQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.91999,
+    "lng": -43.9455,
+    "hora": "29/08 04:00",
+    "recente": false
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-08-24",
+    "titulo": "Bombeiros gastam 1,5 mil litro de água para combater incêndio em casa na região Central de MG - O Tempo",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZENRRThCZ1lBejBnNVBPd09vbnhnM2xCVHN5WmhPOW1jWHJvWDlOWXRzUld0bnU4ZnVnYkNMOVpxM1ZRSVhVMU5sNC13TGlYQ2QtUmNteFpWdWxITWYybllQMUhzQ29UdjNDM21pQnZZeDV4X1VSZWdFTnlFOFNESGxrQml4VmU3bFhsQWx2Q0FqUG96SEFsOVBtdnhHYzRJWWZvbTZYekJQaTZoZ09od29KMXA1SWhMYmdva3ZIcVpqMERZQ0RuVU9QVDktemdiM2dB?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92315,
+    "lng": -43.94577,
+    "hora": "24/08 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-07",
     "titulo": "Funcionários de supermercado destruído por incêndio em BH serão realocados - Metrópoles",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN3VtUkhFY3V6VklnMjZfUDZjdVNkbkFiZXdVX0NFTGRpeGMzQmxYMnBsR0pXOWZQc2FKSmdRZFdEemg3NU01Q1VoQ25RMHRzNGg0NjVQbHlTZ2xueEJDNjBBMXBEMjFKcmh6bTBPb0hFLXM4WmF4T0d1QjBuTFRpQ1g0VkYwZGZRM0JhdnUtaVo1blQzdDd4LVk1UDE1alVqNlhScUhDVGhOTVVBaWZaVEltRVY?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -19.92177,
     "lng": -43.94498,
     "hora": "31/07 04:00",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-07-31",
-    "titulo": "Bombeiros estão há 6 horas combatendo incêndio na Serra do Curral em BH - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEtSTGl5TDlMWUhDUzN0cmxpVTd3eUNkb1ZUR0p4ZURrcDJnYlpsSElzYzR6RUhWbnpCNS1BZC1zV2N0a2s2MzAtV0ozVmdOdTBNbWxaRXJTaFh1SWxIU1pmZ0tFRGpfNkIzZGlVWVRRRkxOWG9ja3l2cVZUNzRWblVwLVFJem51NFo2bjhnS05RTkFhVjVjT1NfU3NyQ2g5eXZndmc3X2NYY2lNZFZlb2IwWQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92021,
-    "lng": -43.94314,
-    "hora": "31/07 04:00",
-    "recente": false
-  },
-  {
-    "id": 505,
-    "data_dia": "2026-08-09",
-    "titulo": "Sete pessoas morrem e uma fica em estado grave após acidente em MG - CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1Vvc0xTVFFqWVJTTXRFQlo2Vk9zbFFCenlZLUNxNzA3aFJ1Yl9WTnNYR05ZQ1daM3dGQm1NcUVNQmVZaW5iODlqQnVBSExEOTY3aW04bFpHQlNlb2hqOHpOOGstaUNvVU9PWG1xd3Rxa00zaWd1anRPclVHSHNLenU4T1BPRXF6c0hlb2FmNkdVUnJFdklKYS1wcDAzUzhNMlZiWGJMV05LS3J3N2toMHQ5XzhEV1E?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.92292,
-    "lng": -43.9447,
-    "hora": "09/08 04:00",
-    "recente": false
-  },
-  {
-    "id": 506,
-    "data_dia": "2026-09-03",
-    "titulo": "Incêndio destrói casa e ameaça outras moradias em beco de BH - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWRGSHZfV1ZseEhoS2s1Q2lTS3V2SFIzQ0ZyUlZJNlBpQkFvZ2cyOUlISEJtc1VvWEVEQ1VYQ1VGcUtqemEzR0d2R0pCTC1hckxZaWYyblk5VHhkWGFpUjBoOGFmX3c1ZjlDYVoyVlNac0JBX2piVE9JS2d6bmk3RjNER0NGZGxoQmdwenNJUEh3aWhWdWI5aHpndWlUX0lOdGc?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92226,
-    "lng": -43.94473,
-    "hora": "03/09 04:00",
-    "recente": false
-  },
-  {
-    "id": 507,
-    "data_dia": "2026-08-07",
-    "titulo": "Defesa Civil retira moradores após incêndio em fábrica de BH - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcExtQ3oyaFh3NzYtZ1VaWEVURkV0RkdYUjgzaDRWV1VtZDVKQ0VpNU5Zb1FkTHVTWlJHUFVmQkNRTFdhNFQtTEIyUDAyQS1wYlB2bHlYRFB0Q21aeVVvb3BuLVdOQS1SNmI4QjlraFFudXh4VUlfTm84U2JqSE5ybU50azJKTmo0ME5wcnZmd0I1a2ZSdWdKcVI5dUxqb0tsaEE?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92109,
-    "lng": -43.94637,
-    "hora": "07/08 04:00",
     "recente": false
   }
 ]
