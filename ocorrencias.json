@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-09",
+    "titulo": "Vídeo: batida entre caminhões provoca incêndio na BR-040 - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3lXYVR6RVpHakxrUWpzS0p1UmplQ0dOLWlCVmxlU1ItUGVVemM1dWxtVkNSQ1VpdG5NTTlFbXFhdUxZR0xzaFg2ZU14UGdGaFJaZzNkbXg1VW5RcVlSSEVHOGVkZmwtZ0pVRFpUQzJ3cjBOTzZWRndEX2twSDEzS2F3SnhBSURWMW9BcHFWdVByM3o4XzZyd01oOEttT3lJajN1eA?oc=5",
+    "local": "Trecho BR-040",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -17.20249,
+    "lng": -46.90548,
+    "hora": "09/12 12:24",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-09",
+    "titulo": "Seis trabalhadores morreram após a queda de uma torre de energia de aproximadamente 50 metros de altura na tarde desta quarta-feira (9), em uma fazenda na zona rural de Bocaiuva, no Norte de Minas Gerais. Segundo o Corpo de Bombeiros, as vítimas - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYm94eWFVcC11dkVnYVhNU0VxY0ZDZTZfSTR2NFZQMjdTNlhkRGRyeVEzQW12N0RhdTYyOERsVzJFckhJdXpLZ21EaTRQTnREb3c?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92529,
+    "lng": -43.94328,
+    "hora": "09/12 19:51",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-12-09",
+    "titulo": "Vídeo mostra torre de energia caída após acidente com seis mortos em Minas - Estado de Minas",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDE5eUpob0pyVEIwY0k4Y1hSQjRaNkUyRTJBMEpod2t1T3B0R3RSdkxKc0xlSFoxalBxSHRscjducUlUWDNPVWtVb04zVl9KXzBhVFFzdXA0QlBUbkxLeFhLbmlKZWd4SmloQ1BwTXRBdTB3UHNQVnY1Z0RVUW9HRTAxNDBBaHFTaEtjeGVic1NKVzZLblgwRUQxa2VSRmhNS1JWMkxYVV9HQWNMRVhlU1F0NERobV84YUhjRVR0RkRIQdIBxwFBVV95cUxQMnNxbVV2VUtzaVN4ZUVXcnB4ZWFUSnQ2cUZnclJ4bmd6c2E0b3ptRW1MYkNHay1nNF94ZjVvOWgyTWdsX01Yc19vOThhTEhaWUc1aTNvS0FjSXdIU3VoeGp5LTItVXpsRldKc19Mei00OUxBUkNveGpTYkxya0VfYko2UWpQekNIZU8xanZnc1BmQ3FGdTE5MnlVNHdoTENvbTNFUmpIZFF2TThJX3l6Wmk5dDJqNlhNTVBiaTVrR3RGMGtBUmlF?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.9256,
+    "lng": -43.94408,
+    "hora": "09/12 16:14",
+    "recente": false
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-10-07",
+    "titulo": "Acidente com 28 veículos interdita BR-040 em Nova Lima (MG) - CBN",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVVAzNG1pWU14cHRyaXE0UlVUR0VUd2VTSFVENmFkajUwaHh4S1MtQ2t0UDlaRDQ3UFk2VU4tTm01LW1GVDJsY3ZzLWNiV1FXOU10czBIOG1VR2w4dEttREVYYmJOQkV2cmR3dVY4NDc4Zk16blNYNEJlNTY3SUxGbU5VemZWLXo3MHFwM1kwNVFQZWNGcERPRE92YTJQbUlVQnU2OGFyZW5kZWZhUnFyOGYzRkpIVlVuNDl1ZnQ3V093VmNaM0dJWEFPc3bSAdsBQVVfeXFMT3JFUURlWk5zNEQ4THRycEwwV2hsbEVOWldxelptSlhrVmE2bHZRWGpqRC1vRGJXV1pobkNObkgydDJTTjVoekotRjVTRVpGbkFValR4cTJfX3RQcTMwa1pvRGJyMnZRUW9VTHdhWjVvOXJmOUZGM2kteGtkUUU4OXdGRTVsMmJTYmdoaG8wSTlQVFg5c1ZGRlZ6cWVrMThRXzUzWWtqRzdzbjZMSmk5QWpPQzM5d0V2bnhIYnU5TWFzS3FIZWM3WV9nSnFNbnR0ZDBJb29IRW90cy1N?oc=5",
+    "local": "BR-040 • Nova Lima",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.01148,
+    "lng": -43.96572,
+    "hora": "07/10 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-11",
     "titulo": "Bombeiros controlam incêndio e passam a tarde fazendo rescaldo no local - G1",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQUwwR2ZXWGpaNHA0d3dnXzZ1dlpzVzFLWjllRENEbEVIbUhqYkJIS0R5WUJRTkpDX3dDRDN5TWFPcTJXQnZtb2Z4dUlTWDJtZmJwNXRhLVByNUZvN3JVQjFTR1lCS2M3MzJlOFoxam1YUTdWWUYxRk5TdEdvYlVHNGlkcC1IbmJYcXhrTXlFd1k0ZVFIaERtdkhQdk5wd2VtdU9PVWdVXzZkcnoxR1pTRzNFZjlpaEZFRmlLWk5jM3dVU2FTUmt3ZEI4QmRxZTFtWldDa1BZTDJScWvSAeoBQVVfeXFMTWF0Z1pXdFY2dGFBLWp2LXNQMldfeG1uc1BSTERfTFZWLWY2ZnJpOUh0LXZGTDBQbzRzcmU4N0ZpT3hGdHFPYUdpNDQ2MU5lNGFsRE13QUhfTVUxY1VNV3RZZm5HQ1VyTHQxUVNxeHlZMUZVZ3dxb1ZmUG9zSTd2R09UOTlhazY2VWxDd1V1ZmY3c1pXaHFSZ3RoNDZUbzlwQU9zZmFSMW9jUmV3YVlMWWU1VmQ2NE9udUI0TGk1ZXVvekZBa1dFc0ZyUFJHR3FNdng0RzJOMzRVOENWZkFqRUxxZjZmek1tcE1R?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -21.36959,
     "lng": -46.51971,
     "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-05",
-    "titulo": "Carro da Secretaria de Saúde de Nova Aurora se envolve em acidente em Cascavel - CGN",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVhwZ2pHdnhfMU91Nk8xZkxjZHJETjlVTmR3ZEZQWmhSSDNZS1h0dDNHcFd5eHA2U1NZODFvN0tPQUpGbkdBOTliOW5HTFptTU9rcUE1cG1GZ0tBMzd5d3JxQkZzY2d3YU5CbS1CbTBtbnpsR0NpRkUxQUVYNzJMdXFjdEl1OUxDWEZrNEFROHRXN3lBNVhQZmI2dENFMDJLRUdjdm9TU1kxNExEVGFrWXdyWQ?oc=5",
-    "local": "Cascavel",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -21.96344,
-    "lng": -45.54841,
-    "hora": "05/11 10:54",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-11-06",
-    "titulo": "PM desaparecido é resgatado pelos bombeiros após carro cair em ribanceira na MG-050, em Minas Gerais - Oia Notícias",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDFuSWdoTEd0VFJSQjFINFlnOW40cDV6ZUtiODE1UzIzVnROQ0VtaEpuZDZJOHNnZHNDLUszVC12R05hQVhTSDR0SUhLd0lfanhxMHJIdnJRSTVYMFJtZmZrcXFYWEtOVGNXVjdsNnZ0TmVaUjVKZjYzUXJUUVVINExxd2dqaTRzWjlrTS1IYm53d0VLQkxSaDVIeEJpS25MeV9Pa3Bla3lIZXVNMnlwOFRRNklaank2b2ozWmkzR21ORlhKUXJn?oc=5",
-    "local": "Trecho MG-050",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -20.1127,
-    "lng": -44.85716,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-06",
-    "titulo": "PM que estava desaparecido em MG é resgatado pelos bombeiros preso às ferragens de veículo - O Tempo",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWWVjR19ndndpWmR2YmJ0WWU2VWVJWGYwTjZ5dzRxUnM3NzBDUXhjZlhIOWpKR2VXV2ZCd3NmQTc1Z2lXNlBqRllhdnc0TGRzdEpfRTdMaFBFM1dvTFlEVWtLMlljcjc3WkxaN3hGN3dPbU5iMTJWWFNBWHZiVWRUby1hdXR2QWlxeFEzMGhnUUptdWdtbTlBTjZaOWZ2dUpIMGxKbUJyWjVydDlaSTF0ek9yM3NGZV9ES29qRmswZG5XNlgycHptRVZicklLem8?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92451,
-    "lng": -43.94251,
-    "hora": "Há 7h",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-06",
-    "titulo": "Desabamento em BH deixa 32 pessoas desabrigadas e imóveis interditados - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUY5Y3hyY3JiMUkyOUZJWnZLSkN6WHl2T1pjcThoS1N1cXJ2bmdtNE5ydTV2ZkhsN1VnQlBZNVFuM0hHWUdsbUVEZGdnN0JpaWRYeWNlRGkyTkJMOHRrTEMyZU01VkxPdXNLck9qOUY5UVRYNWdoRi1sdF9zYTRMVmxhSzJGX21PQmpPcTFfYnk5dTBpRktOdGhYamc0MmVSeU1Xckw1UlNaX1RiZW9v?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92074,
-    "lng": -43.94575,
-    "hora": "Há 14h",
     "recente": false
   }
 ]
