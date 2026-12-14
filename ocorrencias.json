@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-03-06",
+    "titulo": "Bombeiros encontram último corpo após desabamento em BH; são 12 mortos - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjd5OHdyV2hsM28wcVR0c0NFNnJmR3B2N3hIS09PM3RuUWQ5V0JxRjg5QzFzejZXZ2s4TERNejNRakNONXlRR3pvS1hzSlpURHJJWWw4ZGozdUYzdVFTUXZ5NXAyZnZCeVhEaTY0Ylp2ZDE2WWJ2cXp5dW9sT290cGRGdXFmR2RHYXh4S25BcU1HM2gtOGtBYlR6enNKZXhNYUFRX2dzaG9yRW9XYWc?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92418,
+    "lng": -43.94496,
+    "hora": "06/03 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-13",
     "titulo": "Motociclista de 37 anos morre após acidente com Porsche no Triângulo Mineiro - Rádio Itatiaia",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkh1ZXZ5VjhmNUhxVGhvSWI3V090V3p3dnprMVNPQ2pmMEhYRGw2LUNDSW9ocXN1Z0VpOXo2VXdNNVdyWkR1NlBGYUxZd0QyNHJJeEJOOVBZdmpwV0ptY2FwdWVTYUNJNmh1NDZSY1BYOEdBMm8ya2lCN3QzZzR3ZkMtcEt6WHp4WFU2amdrQktzc01YRlU1NkMwMi1mQ0hlaENlWjU5VHZYeDRnQlJnVmZLY1FkRF9RNkFMY3ZRTEM?oc=5",
@@ -6484,19 +6497,6 @@
     "lat": -19.92045,
     "lng": -43.94239,
     "hora": "Há 4h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-07",
-    "titulo": "Helicóptero cai na zona rural de Passos e deixa cinco pessoas feridas; vítimas foram levadas à Santa Casa - Impactto News",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNV9VRTlMZTBrS0hPNGh6Tm1TUUhkYzQ1QnZxRFNEendyczNvSmtCVWM4SWEzdU9hQ0hoeW9kYzdEN291dkE4RDFmdncycVV6cUVpQWREOUNOOFZwZmxrNTdsTWNWV2dLVzVaZmtoOUk0Q3oxZ3JoRWVpMHlDQkhkUE9zbDlhZGJuZ3ROc1hPal8xaDJUTlFVTGp1YTlzd2V5cGZQTnZDUjZmdVM1dGxZSFZGQ0lyUXRHZjNtbU52SXJrQnhpVmhGeFItYUNaOWo0SmRuTDllTHNzUDlfbGsyaURn?oc=5",
-    "local": "Passos",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -20.7152,
-    "lng": -46.61559,
-    "hora": "Há 7h",
     "recente": false
   }
 ]
