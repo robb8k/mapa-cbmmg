@@ -1,6 +1,45 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-17",
+    "titulo": "Acidente com produto tóxico em Minas Gerais coloca municípios do ES em alerta - diaadiaes.com.br",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOENYMEZzbW1QREhVcE5acVpueFNTSkhMWUFsd2JoM3dzOG1BWE9WRXMtYmw4X2k0VUFGNERkSnREaWFmQm5NemtEbmdLbXBaOTdHNmlXZnBScndmMmRpQkdGZ05VbDFZZklmSF9UYWg0ZUdzUVFMQVNCd0FZcXFEVlFDVEFwWXljVmNYVG55b3QxaVhNOGdKU3VRZ2doZzM2Q1BiMWdn?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.91573,
+    "lng": -43.93746,
+    "hora": "Há 24 min",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-09-11",
+    "titulo": "Defesa Civil e Guarda Municipal participam de capacitação em gerenciamento de desastres - Prefeitura Municipal de Colatina",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGNkZDdfOUVYNUpzeUxFZFdQYnI0WmVpWVpkSGl1VW5paWdDQk9saVdRYVpXaGdDbHlRa2FPMGk0YTBZZGF6eXdwQVh1NnNDS3drRzJHeENvam5kNlBqaDlwUzBoMUxNTkJiSzR0V0lDNTg3WlgzYXV2aUZKUHVEN0UybW5ENS1fV05heDJMcmlXYU1qejBrYW9sOWY3YWFVM19zRWdrYlFwaTF0Z0M5WEdiR2tabjN1cHVJUjhiSDhQbzdLNWZ3WTNQalpzR3FMb1ljOHZ5ckJ2QV92NGtkZg?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.91496,
+    "lng": -43.93451,
+    "hora": "11/09 04:00",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-10-17",
+    "titulo": "Um incêndio atingiu um galpão utilizado pela Prefeitura de Poços de Caldas, no Sul de Minas, na madrugada deste sábado (17). O Corpo de Bombeiros foi acionado por volta das 3h15 para combater as chamas no imóvel localizado na avenida José Remígi - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JTFhVQzJyUkw1TUdNd21HUU9LM2NLTmtxVEtoM2JMdHpPZDE5VWVOZHFoV3dyWl9QRU5wZmliMThKLWI0eVMyTldsNFlrdW1fdGc?oc=5",
+    "local": "Poços de Caldas",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -21.79001,
+    "lng": -46.56354,
+    "hora": "17/10 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-16",
     "titulo": "Defesa Civil descarta suspensão de captação de água do Rio Doce no ES após acidente em Minas Gerais - G1",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVll2V2ZZb0JMWXdUOUxBUko1QmZCUVVJMFN3eTgycXRPZzJSekdoRktldnJHUHlhOXJSNFpZVTRWZTRPWHJ4aUJpRUkwSUxmMGVpRExMSS1XMGVlRWFuazR3cnA2ajk3ZzRTZ2cwWjNiN0N4VElrN014aDlYTEtHOWJfeEVEZ2l6M21vcDliYkt3VEUyU1dHUms0SWVfU051Z2QwekJpWEpsN1BvekxnYW1Ca1VRdHExTmpIVmY5Mk1iUUtqLWdRRlJJcnZGTk1MV0VkRlRtRi1iY3d4VGFQdzY5cWtocUM4bThQMld1UDluX3RTQVHSAYQCQVVfeXFMT0dDRmR3MFpiT3FId3p3WGw2SS1fajNzTVlXMl9WQnVTRVdKUTFhR0hPUENQMTN3dS1KSjkwSFk3VEFUanNuNV9weUxNbjRmSVNvdnZod3F4OXRDRnVrbURwWUpFYU9kX0JWcWlIdjNGZndsNWlOWnVOSjh6M3RqLVVWdnJvWGl1NUk3RXNtcVpsdkZRLVVIeENyMUxpc05SbEI5TFY5dTAxWHpsMEY4dVViTjRQQTgxbE4xMk9VVXd0VDU5ekdPeTdaZlN2bHpyS1ZhSzV0Q1pTcGNvc1JsQzdZTmhaSkhCcHhtQUNtOGhOV1ZBMlZHS09BRWN1ZWFSRk5melg?oc=5",
@@ -6457,45 +6496,6 @@
     "categoria_label": "🚗 Acidente / Trânsito",
     "lat": -20.15712,
     "lng": -44.87374,
-    "hora": "Há 5h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-05-04",
-    "titulo": "Acidente aéreo em BH: Defesa Civil faz interdição preventiva de prédio atingido por avião - G1",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdjZUX3NfWThEOGk3QnB3eXBZazAyT29uOWpxQjRGakxWOVB2M1JOOFlWNEktRzZNX2xCeGJIa1VuVzJOQzlfcUhhQm9YZGg0bHFxSjUxRmt0TmhKMzVscV9HbDJHQzNySWdXY0hsRDNmZF9PNUtCdXd6eWpwS0pjTkE5YVowQkFUeE8zZ096WlpEYk9uMjROZXVYYzBhNmVLaExEZXFTMW5saVVGaTVmc2swaHhaZnRkZEdkdHBpS21ua3JhTGNiNHpWcGpMZlJFeEJFWkFxMk1pTzFSakhTUXl3NVTSAfMBQVVfeXFMTWlqRXpHMFVsakQxOEFCZ2xuNkVhWUZ2M2lNNHZIQ0hhSFlrUG5PVDgyNWIwaUlnbEY5ZjFoODlVenN5QmJOYTE5NUtWNkw3b2NSZ0kwUzNxZ0NvaEEtSjROMmJzRzFvUzNuRHNVdjlQMmt1emhBekJVd1haM0RPNXpBWW1wNVZGd2RGM3hrclFkU2JmYjZaYXJYVmdkZS1heldyQ1B6MmpoZWVjUDZvMUhmNV9Rc2tRVDktMFJXckRiMnRvc2ZoWk9tR2MwLVZPZEsyRDRFTjFKcG9xT3N3VWN3WWdYajlXUm1HN1pKemdaaVVz?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.91465,
-    "lng": -43.93377,
-    "hora": "04/05 04:00",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-12",
-    "titulo": "Colisão entre carro e motocicleta deixa homem ferido no Centro de Formiga - Últimas Notícias",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjI0Tkc4WWZBM0RzTWJKeUM2NEVYZVJOdTRtaWQyV0J0TVUwZnh2VFVCcElSOGtjQmxXLWY4NnRITHJPdzRmNUZmSG1WMzJlSkJGUEwxc0hRaEZjeERMNnBrelVVMjZRcGxYRGVKdmg2X2pLS01HSmRzOGhJVm4xOFJWODc3R2lqZU96TmRyOGtUdE1wVWVET0RteUFPaUo0YVRNc0dpSl9mMmdfSnl6cVl6QQ?oc=5",
-    "local": "Formiga",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -20.46768,
-    "lng": -45.42873,
-    "hora": "Há 3h",
-    "recente": true
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-11",
-    "titulo": "Incêndio em amontoado de lixo mobiliza Bombeiros às margens da MG-050 - Jornal Correio Centro Oeste Arcos",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON2NNVFRxaFpRU3hWbWx2ZkpiODZUSjYzMldqRF9SN3Y0QWJYaUxhN21nNzdQRGwza1lZMzFwc3hqR0xTZDY1S3MyMFFNRHRpWl9BQW03bDZCR0RPdlpKNVFGQjhHMmFDSEk2Rlc4bElTa09UMWhyeUhkcGRlZlhtT0xtZTNVbndINjlZY2hVOHdYd1llZG9NTFl4Ykl5NzA?oc=5",
-    "local": "Trecho MG-050",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -20.18483,
-    "lng": -44.9674,
     "hora": "Há 5h",
     "recente": false
   }
