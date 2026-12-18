@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-11-01",
+    "titulo": "Bombeiros realizam rescaldo após incêndio destruir galpão de empresa ambiental na Grande BH - G1",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWm9qek9Zd1BjZGVDaU9BdlpsbVVvczI2WERXbEx2QXZIWnVuMFlGaXJoaW1lYTJoQzBTanMwM3RLZXRudzRvREgxSFRmX0ZjemlUREctdWVPT1U2a3JjZUZON0l3RUZOcVZTSWpiNjdlNGM5VXN3djBGaVZQOHQ1dC03TjMyX19JRzFVQVdSLVBBbnNFVVQwdjVUZDBFeUFzOFA5dzdtRl82SG1mMlpiUmh2RVAtcldUOENqNjN2QjI3RkY1b1lYd0lCQ1dkaW5raHZac2xoczhfVlpDVWN6cnV0SkNZeXdK0gH3AUFVX3lxTE9MUjZDZWcxWFAzWmU3RTF3TDNKZi1zZlp3dVlzUThpVzBOTjZNdWtVUkhFSWZtVkJVenpsNWJDMERib0tpbEdCNTE1Vi1Sd0c0S2dleERSbk00MEYzQlFPTThOeTNfa2tLd0I3clVobEdOajBjQ096RnRiaFVoam51OGlJMF85M3B5Z2lUZy1xaHI5Ykx0Tjhycm1Eb2hjYUtvSEhuVnJZOUs0ZFNxSERDMTlqTUc1Z2V3aXYzMlZvOW53bHpGYjhVc1ZHNDB5c0JxSVpOQWZlMWk5bG5BOGxsY2Q4WWVYUUhNYi1uTVBMNTNzUVdObTQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92284,
+    "lng": -43.94578,
+    "hora": "01/11 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-10-28",
     "titulo": "Condições meteorológicas e decisões operacionais contribuíram para queda de helicóptero dos bombeiros em MG, aponta Cenipa - G1",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQam9Kb1ZGa3NMQlBuZllyemhwc25QNXU0YU1DczJrMVBmMDk3ZFFMcGRYUTZNU3RUekNVYXBxaWlFZmZqUl9RMlZiUS1PSHYtT3NRUDZWN2dEX1V6WkdDY0ROWU1jTk1DRm1xLU1kbG0yNTNtOTY2UFpqUWFfMDF1N2VFWUcxdkJjNEVnQTNuYXp4bE4xY0Z4azIzeHJRYmFGUWN4bDBSSWJqczJwMXBaMnBHdjF2OFlGejB0cFc3aGdUN2FOczJUV2EtMVZNUG5oYzVlZkJWNUU4ZUdWc3hYYXdjeUpodlJRQnNzemoyQnZlZHpzMFdwZFRUTmFtZ9IBjAJBVV95cUxPYWIybTVYd1ZOUHEzMlhuSDJCYjJqRU1IVkhNZzlmYllkTExLVjBfdTFraVhwSVFCTlVwdE8zbGNoY1pLS25qQmlnejBfUVFnS1haTW9XcVZMMjFRaVhjUlIzVl9XTEViMzFLcGwwMjRPU2FNRGVVbmpNRVZIa3R4VnRYektoQXo3Sk5rVlRIbWY5NDVXeDA1eE9UWFQ2MUhQWDFURmk3R3VtY2xmTlRxU2RIcC1peDF0bHd2RDhCN2NxdHpPakstQ2JHOUhrUXdqanJIVjU5bGdsb1lpXzlyLUFKR0lzbGhQcVRGbWtmVHgyRnY2dVBsRGpheWdkVUZIZ0FSR3ZMVTMybE03?oc=5",
@@ -6485,18 +6498,5 @@
     "lng": -44.42932,
     "hora": "Há 3h",
     "recente": true
-  },
-  {
-    "id": 503,
-    "data_dia": "2024-10-12",
-    "titulo": "Grave acidente com helicóptero dos Bombeiros de Minas Gerais - Revista Forca Aérea",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0wtclNwUTVacWVCV1luXzlvTVBINkliak43R2YyVkNIMk5vdkhleW9MeTczdndaTGtRRF9icmF0M2IzVnNmT3plODFJM1ZyTWhOMW5yN0VTcVFlZGpPWFNQS0JHNGYzdDFSMTdVSTZaVXRJeG4xY0x0SlVrbS15UDNJTTZZemhsVjZ6SXFNX1o?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.92052,
-    "lng": -43.94437,
-    "hora": "12/10 04:00",
-    "recente": false
   }
 ]
