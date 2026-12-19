@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-09",
+    "titulo": "Combate a incêndio em loja de móveis mobiliza bombeiros por cinco horas em São Francisco - G1",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObDRFdlh1cHhZd2I0T2k1RzdWdERzMXNqNi1vbWhGc054S1VVNGhWY3NpcVE1b3E4aEh6Uy1LWnRlMk44ZEYwQVp2Vkpva0hWU2F2RjhjV2M4dWFPSkVkcHF0bmhKM2xBbU9ESndLLXdYMzh6cGRrLUdfeVdJQ1I5UGdSSzJLZWRfMHJ0bHltVFpIOUs1b3ZkandwQjhvcW92MkdyU1I2TDdWWWJ5ZEpxc01scHFlTG1MRVZsMzZoR3JucEMySklpc280YjlTV1Vrb2VUOVc3Z3VsRm1oME1obndOcmXSAfMBQVVfeXFMT0tVMXpFbUZHOFZWT1M5TlltNDR3VkRKZmlaWWd3N0pzeno0R3d1TmpIaXRyNDMxNWRRa0kzelJFY2JvaElpTGNNVTYyZFBWYklmZC1qODBMcnJQWXRlMXNzd3pKVzhIbjhPOUNlQVFSVFoxSHh2eG1DWHdXU0lSMTlPXzlGWEhxMWc3Q3pIQnI1WFhPZkNSMENlWjdtZ0tnM2dndm5tbDJ0S1gxRG0xUjk4VDlGTHpWd0lnbE1uRENBVGhWMU5BNTFSZ2xMRDFwd0oxV0JkbkZGcVlkQzg3X3dSTFljTUxzb2RUWE9FdGJmUGxV?oc=5",
+    "local": "São Francisco",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -15.85713,
+    "lng": -44.89261,
+    "hora": "09/12 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-18",
     "titulo": "Menina de 7 anos é socorrida após inalar fumaça durante incêndio em BH - Estado de Minas",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVdySHJkbzFwZ1VQSU5ZeWtsMjg0c1Y0RXZ4TWNZMTNIdjE0VHpodWxpMTNXaFAwdnR0WTdMZGdjaTFzRlFFYlQ5YTNpMVh5M3BlbEVhamRCTFVMbFlvNEtkV1FuNGFrM0VtODJpdnhuaHZrOU5HbWI1Tnl1VGNGSW1iUnBBcGdreU01RUxhcmZqN01ya3pIc1UxMWxBcThVUlNRN3dpZUx1LVhMeWhYQ2doa0ZJamRNRFgzaNIBwgFBVV95cUxNRjllRDhIZWxLUFQ0Y2MwWlVfTmh1c0k3dENTNklTLS1BaUN3VVpadTJ3SWZNbThkdVNVWFI0ODFIRkJVQ0M2MmJmUjhaNF9BVUh4Zk91amFFZ2VpZEM3SkFXT25OeDEzWF9QZVN4ajZWNmZuVzV5NEhQd3JsOWQyQTltRUFKLVMyUlRoWV9IZXFEQ3htbWt2dVVvYTdnU01yczgwZWwxVGpLQTNlSDZEWDNDY1BMdndBaWV6dDZndmxSZw?oc=5",
@@ -6484,19 +6497,6 @@
     "lat": -19.92333,
     "lng": -43.94363,
     "hora": "05/03 05:00",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-08-14",
-    "titulo": "Sargento do Corpo de Bombeiros morre em acidente na BR 262, em Iúna - A Gazeta",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzg2ZkVmcmloZzFFam9Bb0NjQjNGQ25ZUm1KTVRYMjFCWjNNZmhHdVU1dFIxMmxnWXRjTF9DMGxWTHNLV1lUUUlnTXpsTmZabFdSdzVJYzZpT2VMaGFKM1l3OWZlQzhVQXVKVUFzaVV2TGxrdmZadFZhd1M2RFM2MVNCWEJBNXF5SVBqWnlyVEZIN1dNek1VYUpfTFNpeWVVeVNTaVRwcFJYSGE0Y1Bv?oc=5",
-    "local": "BR-262 • Iúna",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -20.27773,
-    "lng": -41.78184,
-    "hora": "14/08 04:00",
     "recente": false
   }
 ]
