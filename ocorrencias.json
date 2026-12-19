@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2026-12-19",
+    "titulo": "Um homem de 21 anos foi resgatado pelo Corpo de Bombeiros após cair em um buraco de aproximadamente cinco metros de profundidade em uma obra residencial, em Sete Lagoas, na Região Central de Minas Gerais. O acidente aconteceu na noite de se - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05dDlTU2k5eGtjaDhyZG9sUlAtd0kxN1ZQSG9oZWdtS1kxejdUZTA2R3NDc0RDZHUtLUtySUdnUDVNaF9kcVR5SmdfUUcxd0lqUGc?oc=5",
+    "local": "Sete Lagoas",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.46461,
+    "lng": -44.24503,
+    "hora": "Há 4h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-19",
+    "titulo": "Batida frontal entre caminhão e carreta deixa dois motoristas mortos na BR-251 - Impactto News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnB4VG1BdC16TWl1bVNlcUFMamNMZndqX1A3bjVHM0RnYXFyS2JHSWlJbTFCRDN4NnlXZVlYb1VlOUYtYjdsRDktRENaeHVEbXZoSXIyUXY1Ni11ekUzY1NxZGFnaldyX1B2a3dKLXZOdzdCcW5BMkQ5d3JmcGlMSU54d1A2bm9rc0k5VTQ2THFGVmpsSzA0LWNlaVBabmdKNm5obHBNWjcxQUtjWnZwS2gyZ3A0d1NRMXVqQjkzWQ?oc=5",
+    "local": "Trecho BR-251",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -16.64728,
+    "lng": -46.72697,
+    "hora": "Há 4h",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-19",
     "titulo": "Bombeiros resgatam jovem que caiu em tubulão de cinco metros em Sete Lagoas - Estado de Minas",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzFJWW1oUmZ3d0JKOWktMGxaOGpzWWVtZm5mS2QxMDNTemNKbjE3OWlEaGlRZU9mWU9Jbzcxd3hCQ3dmU2R2ejNYNUFvb3MwS21aV0VvM3hwR2RLb3JvOWwwWlZVRkNnMlBnNVJ3SFVKTnh4dGMtY0VjNjlHZDhPaTdHZXdOYl9vdDRTaWdoWFMtMHFtQm1JbkNBQ19DaGo3SG8xZkZEdWFWaDluRUc4UzV1dDN6ZHc5ZFYzLWlEVndpZ2PSAcgBQVVfeXFMTTc3YVlqMmlPX0xRYk5samp1UmgyUnl4ZU5fMG1yZFlLR2Fjbm52a2pzc1MwZDFDZU5OZi1XSWhuVGNGVm5SU3BHS1d5UEIxYjRlZHhTWXZpQ090WEVocmlLZFJKdHJtWHc5ZGVadlZBZUQ5LXFqTG9qUEY5Nmp5QlFVME91QURjWDFXVEhNYmNrSXhfa0VrNE9mY3h0dFJaRXp4MGRJb1ZyWl9heGtMVURoSHMxS1ZHVjc0dnBTdVFuU3E2X3hMa1Y?oc=5",
     "local": "Sete Lagoas",
@@ -6471,32 +6497,6 @@
     "lat": -19.65265,
     "lng": -46.22631,
     "hora": "Há 7h",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-11-15",
-    "titulo": "Carro capota e invade pista contrária após acidente na BR-381, em Oliveira - Portal Gerais",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVNJN3RISkJFNW1FNExaWGo0M3VQV0hsREJLbFJrUDhpNkFfMkFFSndBaGxSVDNpcTFxd0JoQ2JLMFkyVHBKOWMtaTlfZzN1QVVUd0hITjV5cFhKNGZzVGdYZWNtOUFoWUczeEZMZ2o3YnFkNWZubUNBVFIxQ21tU1U3TjVFOGUwbkNrV19vTVFMb3hBQmdIWlJPNU9sUmR3?oc=5",
-    "local": "BR-381 • Oliveira",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -20.84847,
-    "lng": -44.83768,
-    "hora": "Há 15h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-14",
-    "titulo": "Colisão frontal entre duas carretas deixa um morto na MGC-418, em Carlos Chagas - Plox",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZG5YSFRtZ0NUS2w5UEk0SlcyNXlqdE54dEd1YzlhZ0tWTHFXQjJDWkpDRkV2bG5tWVVOcXBsR0lHQnlReWFFYkdwNkRPOUdmZ19VUTNBVTBvc0xqOXJvS3pLNDJCWDkyTVZlSkljbWhTSGZVXy1Oa2lsTDA0S1FNWVZjSQ?oc=5",
-    "local": "MGC-418 • Carlos Chagas",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -17.70122,
-    "lng": -40.76567,
-    "hora": "Há 14h",
     "recente": false
   }
 ]
