@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-19",
+    "titulo": "Bombeiros resgatam jovem que caiu em tubulão de cinco metros em Sete Lagoas - Estado de Minas",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzFJWW1oUmZ3d0JKOWktMGxaOGpzWWVtZm5mS2QxMDNTemNKbjE3OWlEaGlRZU9mWU9Jbzcxd3hCQ3dmU2R2ejNYNUFvb3MwS21aV0VvM3hwR2RLb3JvOWwwWlZVRkNnMlBnNVJ3SFVKTnh4dGMtY0VjNjlHZDhPaTdHZXdOYl9vdDRTaWdoWFMtMHFtQm1JbkNBQ19DaGo3SG8xZkZEdWFWaDluRUc4UzV1dDN6ZHc5ZFYzLWlEVndpZ2PSAcgBQVVfeXFMTTc3YVlqMmlPX0xRYk5samp1UmgyUnl4ZU5fMG1yZFlLR2Fjbm52a2pzc1MwZDFDZU5OZi1XSWhuVGNGVm5SU3BHS1d5UEIxYjRlZHhTWXZpQ090WEVocmlLZFJKdHJtWHc5ZGVadlZBZUQ5LXFqTG9qUEY5Nmp5QlFVME91QURjWDFXVEhNYmNrSXhfa0VrNE9mY3h0dFJaRXp4MGRJb1ZyWl9heGtMVURoSHMxS1ZHVjc0dnBTdVFuU3E2X3hMa1Y?oc=5",
+    "local": "Sete Lagoas",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.46852,
+    "lng": -44.24676,
+    "hora": "Há 2h",
+    "recente": true
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-18",
     "titulo": "Uma criança de 7 anos ficou ferida após cair de aproximadamente oito metros de altura na manhã desta sexta-feira (18), no bairro Vale das Andorinhas, em Pouso Alegre, no Sul de Minas. A vítima caiu do segundo pavimento de uma edificação e foi socorrid - Instagram",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xN1NXWFhiNGs5dXdPbk52WEM5Q1EwNDV0UVBPRm1vMnZiaW1IY0RvQTYtcTlBWHF3MWUzbElWTU1nR3F2NmtTRjFtZHJBLVRMZnc?oc=5",
@@ -6485,18 +6498,5 @@
     "lng": -40.76567,
     "hora": "Há 14h",
     "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-14",
-    "titulo": "Bombeiros resgatam casal soterrado após desabamento de casa na Grande BH - RedeTV!",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2JMY1ZVT0RydzdyVW9xeFo1WnFDSDg1NGp5R2ZaVmFMMVR6SFZ0OXFKeUVsOXlJcVV2MUhGUkJtUDBOSWF3Vi1CN3RFQUtqeHdzMlFxX2ZaYkpVX1A1VlZ5R0gwdUtuQ2w0TlZ0U3Utalo5ZjZIYVc2MEZ3bVlCNGtDWDVIOVVwbUZldmFrZ054VkhBUV9sOVl4NzB1SnJsbG16RVhvSDg0QTNDRElkT3R6Sm5DOUE2YzRkV1hB0gHWAUFVX3lxTFBRMm42eWJmbGJTeXdMZ29lMkdpWkZRWGFFS1RGM3ZuV3NQWkMydnJBZUhvbzJNV0ZlVWdmMVBxeFV1cXFnRERKMEY1SWtocl9fOTBTWFQ3NEZhRHhLelQxTWwxYldFSkVLSi1peHpiS3hIZ2NHWFNBc3ZSWlA4RGpWZ1ZfLTM2WC1SZHEtc0hHRWN0NDB4X3BTbUlnVDk0Umg0d2pSd3ZsX0NFWlJtV05kRk45d0JZRnp0ZUJHUkJ5Qk9WVHczTm43eHlHdkg2MUhOczhVT3c?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92571,
-    "lng": -43.94589,
-    "hora": "Há 3h",
-    "recente": true
   }
 ]
