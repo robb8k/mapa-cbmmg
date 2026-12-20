@@ -2,6 +2,45 @@
   {
     "id": 501,
     "data_dia": "2026-12-20",
+    "titulo": "Bombeiros realizam prevenção contra afogamentos em clubes - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDZkd2pNakpZZmp3b19VdEFBeDBCY2JqVDQ5WEJGSmxxNDVXUGFrdlc0Y1RpR1dHbVZaYU5HaDk1S2QzWGpvdEpQa0VrMTdfazBFMHlPQVNyNFpFc0lOdWpLNjJfWFM0Z3JTbUtZVzJxRzJnM3Y5cjBaMEY1WnVVVnhPZlNkMkctTHkzdGlrQXZuc1FtUHp3eWJ6UzhjU1JVRXJyTXo5T2tVZw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.92714,
+    "lng": -43.93267,
+    "hora": "Há 16h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-11-09",
+    "titulo": "Incêndio atinge área de supermercado e mobiliza bombeiros em Governador Valadares - G1",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNalIxU3p1cmQtZ0g5V0pNdjMwbTlFUXFSMkFaNjV0cGg3V3otX0xmM1VYTF8zS19pVEpGT3JkY254alBqd0VRcXRkbWF3S051RW80NXVkNU5vNlI4N3ptNGQwaFFteGFVWDZrOUhvQm5SR0RfMXB4SHE4VE5jZ2JKS01oOExPVlhER2V1WEVmTlg0NmVGbWdwVjNFaFJHUUpMU042TEZPY2ZOY3lHY3MtZktOMUwxaElsT01OM3N4OFB4Nm5kUm4xUFVMMHF6d1lVY2xydnN30gHkAUFVX3lxTFBuTFpBTEJza3lIOWZfMlgzUUhtOFFpX1R0SE5EUWdzaTVnbHBSRWJtNTVmYmstaUFId0lhZXFYX0ZoNnB0cmsxem9ENklKY0tFdXE3R2JrUk9Pa3JPUlNzeU5kNzkwZG1Nc285emRBQmJ4MGxFZTFvbFdPVW5xQVdxRVlEUVdBU2hzS2JHMzhOOTRuTUZGSWZfdE1INXpGSjRwaGR4WUp2WWdkbU16TEpqdjB2NWNXYTZyWDVpT0ZNS2NvWDZZOXU0bnZBSDVmTVMwU25vcjhZYnJkdlpPRXBkSWpkQg?oc=5",
+    "local": "Governador Valadares",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -18.85573,
+    "lng": -41.94474,
+    "hora": "09/11 05:00",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-03-13",
+    "titulo": "Governo do Estado anuncia edital para o novo concurso do Corpo de Bombeiros Militar de Minas Gerais - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXB0bVQ5ZWVscGd3MHR0TlQzb1dUeGo4SGVmU082bGhPaU03eDB4dE9uWGhEQnNGdVE2eEtIMnZUZE83bjFXMGduajUwZm1qdlF0c0ZOSEpybFFLRkFtdHhqTlJlMlNMYmR6Tll3bngtUFNsa05fVVZyRmlPaUJUa0xGMVNhcFNqUXU2eGcyd3M3WllOQTZ4Nkh3RHdXUmVSV0M1X2xpM2xtRzZ6eU11UzVxdEMzWXltcF9hSlJlSkNXcDRrSW9vaW1BN1VEWDdNMlFGcWVoSGl5Zm91R3JuTEYxZw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92788,
+    "lng": -43.93352,
+    "hora": "13/03 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-20",
     "titulo": "Adolescente morre após capotamento na MGC-452, em Minas Gerais - Correio do Povo Penedo",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmFIem1YN0J3bmpsdm5tWGxYZmdZQUtUdm9ram9JRWNmUGJrUDVCbkJ1UHEyMGNrY3Q1TDFuUEx5aXNYUS1pN0tzZUhUcEFvTDhrMFRNUmFwMVcyc0ppMWVrR0g1NEgtRzd1OTc4TjVkYmN3SUxBU1dfU1A3R3hKNzROTGUwQndwQmFWNzdWcVFQUk9TTU83ZmxXT3FwREE0N2dteUxGZkxnT1hzMDlKcVNn?oc=5",
     "local": "Trecho MGC-452",
@@ -6458,45 +6497,6 @@
     "lat": -18.9004,
     "lng": -48.16193,
     "hora": "Há 17h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-16",
-    "titulo": "Bombeiros resgatam 5 cães presos em tubulação de água na Grande BH - G1",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVnh2ZVVOLV9KN0Z5UzBKb216V29YVm04djExZ0RYTHk4ZWtxLXd3SC1HNFhBVGFWUTZ2b3EweVBKdTlBMTk1czg4LU1fYVNQd0d2UGpYNjBKM0UxcXlvTFQwZVo5RGV3dnF1TlpzOEZDM09JWWdXWTFXUzhORkptYkN3N2xwZ1NYNXc2WGVMenYwODlyUThtUzZrSnVudFBvMmxPVTlvcnZwd0l6OWlTZDhXWGlBOEtlN0RYa1lvcWgyMml3Z3JhdWNYblJJX2VBWHNDRnNudm9zVDF0SEZtdHVR0gHwAUFVX3lxTE9EZnhmQTFRMUVTa1FaclFLdUxVT3plOTM4UlVicTdveU1oTjVmUnRXT0J3V0pWMk5vNWFRVVN4c3JwOU53Sy1UZjNzdzcxOEVpNE9hSnc5QnpUX1FQVXVCb1JyTFpyNExLOUt1T0VYX1BoZDhQdjRhUnJJT1VDVzUyVTJ1eXJsbVpVblJzLURnSUNZYmZLeFRUR2dWVXJDMEJhQlBQaUttdEVCbEw2TGNCbjRSQnFBdl8welZjdzR2czNvRkdLQUU0UXh5My1LQzdiekxXVkxOYWQxZG0wNEJ3VmY2aGl1dVFkOUxrb2pLRQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92243,
-    "lng": -43.94323,
-    "hora": "Há 2h",
-    "recente": true
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-16",
-    "titulo": "acidente na MG-369 - Jornal Panorama Minas",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb2N4ZlZFM0FOMkF0RDBOTVRMYjIwX0lKT1NRY2ZYYjFYdDVMcHlzc3lJMDd2RjRzZTNJR3VHeUk1c1dpNmVfT1g2Qi1EM3pfLTVIUkNIUWREYWNXNG5Pd25mNC12RGlDTnZrUWZlMEFqaFY4eFdCVUtBU0x3b2JPNzFTczBHWDVWb3paa3k5WHZlcHBmVmtKeWZDRjlSMDZ0ck8zcVVFTzZXOUFZZXRaYU1Ic2hVdUUtcDJpeUhJcWc?oc=5",
-    "local": "Trecho MG-369",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -18.91451,
-    "lng": -48.24459,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-15",
-    "titulo": "Incêndio destrói depósito no bairro Delfino e provoca desabamento de paredes em Montes Claros - WebTerra",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjc3RndWczVJQXRLNW9zeGE4cU16SE5uRUI5Z3dBTkZnMHZDdHRYeHc4dDZ1MTVMSEFPUzBBVE95eE5UYVFFVHEyejg5U3V4RVNUVHoxR1FNelNEUWNDRWJiTm01VWNFMDMzaXVfRFlLRHQwWWZTcDJ0Y1AyRzJMMXF2SE1qbGVvVEg3UWd6SnRXS01HXzdobXpUVmpLY1NfYU42bDFYWDVnSmNfeTk1STEyeEg1NlIwejNhdmRhMFkzdXZza3B6RA?oc=5",
-    "local": "Montes Claros",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -16.75111,
-    "lng": -43.87018,
-    "hora": "15/11 10:08",
     "recente": false
   }
 ]
