@@ -2,6 +2,45 @@
   {
     "id": 501,
     "data_dia": "2026-12-19",
+    "titulo": "Corpo de Bombeiros reúne em livro normas contra incêndios - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd2JrT1JzVmlZSjY4d0VqM0FqcHFiVU1yVWlTVVlsZkhCNW5QeXJrWVYyNlU1LWtoZUp4VXN1VmhCX0NSWFgxVUZzMTlpQ2c1SlBrZUJFQm85MUc1QzhwTGlROHFmLXRJOXRfWENWNkFTdFVJMjJfX3NBd0EzMzBFVTkweXRNdHZxZ0dWNTdITGVvTERvU0lObUN1NHp0RzNpbjJad0lxd2pEZw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.93068,
+    "lng": -43.93459,
+    "hora": "Há 17h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-19",
+    "titulo": "Acidente entre carros e carreta mata 4 em MG; criança está entre vítimas - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmlEWHBVTWd3amRyeUgyQUoweG5PM3kwQm44R3VRLXU3UTlVUDlXbGtfNmRVR1lmdjRZaEdkR1VxVnEtaDg5YXRTOFdkLXlpZDdQMjNsaGNmZE5md3g2YTJucEkzMENoZlpBai1nSGxfa0ZuYlZTa0M4TWhyNi1WejRYWGdScHNvejdhUlZLUEtrTWVFMzVhdDhZWnV1alJra1FHNVVuUW1lOERLbDFGZQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.93068,
+    "lng": -43.93597,
+    "hora": "Há 11h",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-10-31",
+    "titulo": "Bombeiros combatem incêndio em galpão em Contagem - G1",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3NqV08xLUtlNVFZLWRJamRrNExuRnNWS0ZvXy03bmxlbEZSVG1IeTM5b1lEd0JHLTZIc3p3eWZoWUNCN0dTUXhMQk9DaHpnckUySFYyZGhROGhYekZKMENSOGZ6NU1JdEN0VWphVjlkZnZUeEhVSEtzZTBjYXVmVlZXV2tVTWd0NmtxbVNBcmxGM01wWWdZaHRBSmo2VHlPZlh1VEEzNkx2c01IMktwa9IBvwFBVV95cUxPdFV4bWNTQVhmQWtXUGc4aHdwUlpEbzdMWmx4Z1dqbG10Wmw3YzhVQlVISHgxazBHWlh5c2ZvMnhRQ3c1Snc0VGhtY1ZZNXNUZGlXX1hnS0RLTTE0MFVRTHowNXhhSUlFa1RsSGlXRmctaVpmcWFFaGpVbjR2alJWeUVFZUlXMG1Nbkc3RDZOTHlVNWlaWEZlRXRsRF9VYXhyOHVMRjBsSWFkNGdVS19YZ2x0SmljQmsxYXFUeU5NYw?oc=5",
+    "local": "Contagem",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.91334,
+    "lng": -44.08286,
+    "hora": "31/10 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-19",
     "titulo": "Acidente entre dois caminhões deixa dois motoristas mortos e passageiro ferido na BR-251 - G1",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTBIM01JcTA4cW5JSHdFSGdaRllKendjbHpNSmlmZ2hxTHYzXzNqMml0TlE4cjBoX0V0OUY3d3JrMXd1ekJ5WjA0VWJKVXp2YnhnT21BazVZaktHZW5yem0zY2JiaEJxLS0ycFUtR0xzOHlqZ0VINW9vbXExaGIzYWo4LWw0clVZdEFUVXluYzBjRVdKbzRocmZGbU92ZW1rVUVkbkxEaWJ3NGFwQ19zMGFOQS1RVDhwVHJCVlRBRWFnZmJHclRBRmZseUhjWmh2TUNxb1hJdlZVSXhSTFpyb3V3UmPSAfMBQVVfeXFMT29mNEZGQWhEdVZoWUc1WFZQXzhITjdrREp0c2hxR0s3TlNfb0Qwb0lvaUhwcDNKRmlCOEdfTUlIVlpZaHU4Q3ctS3lwU1JSeTNRN2Z5MmF5bDFUZVZsaEtkcjY5ZlJBMFJPOFdYZ0E2dEppM2NaenJkVjhzRHh3ZE1IYnFSTVotdjBUemM0Rm1DeDZ6X0RkTVh6a1gzcjQwSGw2Ty1oclNfZDh2N1c5RW1RZDg4ODhLb0NZSnR4c1pNM3BLbnlxZVZfYTBsV3M4SW4zTV9wcFNxaXlzQ0l3Y2ZNY0NYN01zNTgwdGtFTWpWdzVN?oc=5",
     "local": "Trecho BR-251",
@@ -6458,45 +6497,6 @@
     "lat": -19.92373,
     "lng": -43.94537,
     "hora": "13/03 04:00",
-    "recente": false
-  },
-  {
-    "id": 505,
-    "data_dia": "2026-11-16",
-    "titulo": "Incêndio destrói cabine de carreta bitrem na BR-262 - Araxá Agora",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWdQMVN3VFk4Y3g5TktFd3Z2MHd3amI4V0d6aDJyWFh1Qm8ta3J0VnhEYVkyczFfY0lPRFp3ek9vSUYtekNRYmFhNVY2bENZdGxGS1k5ZGFERDIzamlCSGFuR2pMRURXb3dYLTlORmlKaDRaRmt1TFpYdWlrdVJocXROVXlVamNZRzFObUpOZTluQzg?oc=5",
-    "local": "Trecho BR-262",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.86669,
-    "lng": -43.94108,
-    "hora": "Há 11h",
-    "recente": false
-  },
-  {
-    "id": 506,
-    "data_dia": "2026-11-16",
-    "titulo": "Incêndio atinge dois lotes vagos no bairro Jardim Califórnia, em Formiga - Últimas Notícias",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGgyamZXOGJtRjNFTVRPSlZUYlNfZ1Z1YThqc3VQTU1YY3RGcncxMGVucmVaWWhHVWpSSXNtQ0dBd20zam8wcXVfRV9lU2hDV0ZDS3JhczV6bTF6VzJlLTFJdVkwd3FqV0VuWm1lM3lCSkVobjN5aC1XeXVFWVVPOUtsN2JKTUZnWDdqbFhwcUVaUGVXSWVRazNHUEJEQUFYTUt0ckhMVmZnMDVJaUlpOQ?oc=5",
-    "local": "Formiga",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -20.46325,
-    "lng": -45.42397,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 507,
-    "data_dia": "2026-11-16",
-    "titulo": "Morrem jornalista Poly Novais e marido após batida na MGC-369 - Rádio Itatiaia",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNajRaT1ZHUmhnbDNuWW5VNWQ3UlNNX1VHem0yZ19uWUZjbUx3a3p3UlZMc0RJWkxQMXg0RUpoYWdadC00SV95YWVjVmFXVFBVWkV0NXk2VjhfWlAxOV9aRTdqXzVhdG9OR2ZlYVIzbktEU211RzktUVlVbUloR2RIdXlGbTdmUU1CSVF3elRtZ0I4THFHcWVpVmZtNFVBTkRjSVlv?oc=5",
-    "local": "Trecho MGC-369",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -20.99544,
-    "lng": -45.58859,
-    "hora": "Há 9h",
     "recente": false
   }
 ]
