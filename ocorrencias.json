@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2026-12-20",
+    "titulo": "Temporal em BH deixa carros submersos e mobiliza resgate de 10 pessoas - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaU10TDFMb2hjLWRhdXBvOWliRG9MTEd4ZTVtZ0U5UkpaTjR6LWo4SG1lZkp4RjJmQklzS2Y3Vm1YdlhQMW9kSFczOGc4SnNzaGwxODgyUkdFUnp3Ylk0WkdPTjhZZnRRcFRUNkJKbVA2TXVLX3pMZlhQN0k1WXdWa3RmYzFRTTNIelVlWktZVElxUnExV290UlEwWTlJd2RBOEk5NWxMbFVJdzJlRHQ4?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92587,
+    "lng": -43.93271,
+    "hora": "Há 1h",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-20",
+    "titulo": "Dois turistas de Minas Gerais morrem após afogamento na Praia da Enseada, em Guarujá, e bombeiros reforçam alerta aos banhistas - Diário do Litoral",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOUY4c3FNV256NHp1NkRRSlpWSk1wUGlfbS0yeDJIV0NxSlJFM1pEejQwRmVMa080bkdaSTlRU2tScUtoLUZrY3RWbnpSbWJiN0lCeWNlU2FGdERVTFlBMVhHTmhqUnJRWG5NN2dsa3EzTmxCUTJZR3k1cU9yRVloQmRqRk9uUXRaWmZSOHU2RzRFREFEcnYxcmE4Q1A1WEx1X3NEd2thc05teGIxZ0hzM3pzSlljVVJtTkRJNlFiWlVseC00ZnNVenRabHB3Q3RBbGpnR3BqZHlvM1cyNktNQWhldjU3OXF0V1JyZnVwSkUzdXNSWk5IUmVCZUE?oc=5",
+    "local": "Guarujá",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.96391,
+    "lng": -44.21026,
+    "hora": "Há 2h",
+    "recente": true
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-20",
     "titulo": "Bombeiros realizam prevenção contra afogamentos em clubes - Agência Minas",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDZkd2pNakpZZmp3b19VdEFBeDBCY2JqVDQ5WEJGSmxxNDVXUGFrdlc0Y1RpR1dHbVZaYU5HaDk1S2QzWGpvdEpQa0VrMTdfazBFMHlPQVNyNFpFc0lOdWpLNjJfWFM0Z3JTbUtZVzJxRzJnM3Y5cjBaMEY1WnVVVnhPZlNkMkctTHkzdGlrQXZuc1FtUHp3eWJ6UzhjU1JVRXJyTXo5T2tVZw?oc=5",
     "local": "Minas Gerais",
@@ -6471,32 +6497,6 @@
     "lat": -19.62042,
     "lng": -44.04036,
     "hora": "Há 18h",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-17",
-    "titulo": "Bombeiros fazem buscas por jovem desaparecido após afogamento em ribeirão de Santa Juliana - Araxá Agora",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR0xBNWJvWS1tUVpTUHAwS01GTk5IRWFuODM4NEUxLUQ3d0YtLUNwRG41LXZFcGwtbnJfSmVRWXRncEc0NDVNMS02MlB6RXJFNmpURUhlNjdfZFRJaThnOXlSWlRtRkoyMlpwcmptV3BJSEhIYXFaYm1fR0kyeFlBLWJRRWFGSmZzaGFJZWVqdFpjSEtVSmJwb3B2ZWRoSXl3SU4wS29iQ0dCYVVfc0JmQzdrNHZzd1I3N2FReDkwNHhpeUlib3pr?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "aquatico",
-    "categoria_label": "🌊 Emergência Aquática",
-    "lat": -19.92212,
-    "lng": -43.94749,
-    "hora": "Há 1h",
-    "recente": true
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-16",
-    "titulo": "Acidente entre dois carros deixa 2 mortos e 5 feridos na BR-365, em Minas - Estado de Minas",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnVzYmlhdUk1UU9YOTF5SUhoR1NlZlBweXhueWw0b0JPeXJVb1RiZTVtdlNRbmphQnRYMXpyNEhibDA5ektUYmt0Y2QxcFdTcFlhVWZBSXhWRW0tdU1tbk9oU3hzZTdWVG9Yd1pPampfc2JqeVVHTEIzNE1mSWVoaHdfZk1CSDI3SWxMeDU5YWJ0QkZKOUp5Rll3YUZoWVlfOTZTa284NVNyWkRVYTZDczRyTHVRNHBNRDFFOXhYUdIBxAFBVV95cUxOSnU1M242UV94QXZjN0J1aWJCQlJWek5tRzhzaHJTZjdwbjdoakdfNy1FRzBnMVdrSzVoOEZFSW96Vm4tUjJsOU83elJHZEVhZTdfSk50c2Vfc3VuWHZ4YzdjbVNxOEpsX2U3VktlWlg2SlFUNFRBOGhFeHdBTVB6bGxaanJYaTE1TTFQSnFHOFJKQ290dUdQc0w5Vm5QUFVTVF9HOXVRS3V1Tks0Z3A0Y0pzR1JfUWJlUVY3QlpmUExmNnQ2?oc=5",
-    "local": "Trecho BR-365",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -18.9004,
-    "lng": -48.16193,
-    "hora": "Há 17h",
     "recente": false
   }
 ]
