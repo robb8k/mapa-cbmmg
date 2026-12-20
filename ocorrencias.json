@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-20",
+    "titulo": "Adolescente morre após capotamento na MGC-452, em Minas Gerais - Correio do Povo Penedo",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmFIem1YN0J3bmpsdm5tWGxYZmdZQUtUdm9ram9JRWNmUGJrUDVCbkJ1UHEyMGNrY3Q1TDFuUEx5aXNYUS1pN0tzZUhUcEFvTDhrMFRNUmFwMVcyc0ppMWVrR0g1NEgtRzd1OTc4TjVkYmN3SUxBU1dfU1A3R3hKNzROTGUwQndwQmFWNzdWcVFQUk9TTU83ZmxXT3FwREE0N2dteUxGZkxnT1hzMDlKcVNn?oc=5",
+    "local": "Trecho MGC-452",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.86185,
+    "lng": -43.90209,
+    "hora": "Há 11 min",
+    "recente": true
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-19",
     "titulo": "Corpo de Bombeiros reúne em livro normas contra incêndios - Agência Minas",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd2JrT1JzVmlZSjY4d0VqM0FqcHFiVU1yVWlTVVlsZkhCNW5QeXJrWVYyNlU1LWtoZUp4VXN1VmhCX0NSWFgxVUZzMTlpQ2c1SlBrZUJFQm85MUc1QzhwTGlROHFmLXRJOXRfWENWNkFTdFVJMjJfX3NBd0EzMzBFVTkweXRNdHZxZ0dWNTdITGVvTERvU0lObUN1NHp0RzNpbjJad0lxd2pEZw?oc=5",
@@ -6484,19 +6497,6 @@
     "lat": -16.75111,
     "lng": -43.87018,
     "hora": "15/11 10:08",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-03-13",
-    "titulo": "Governo do Estado anuncia edital para o novo concurso do Corpo de Bombeiros Militar de Minas Gerais - Agência Minas",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXB0bVQ5ZWVscGd3MHR0TlQzb1dUeGo4SGVmU082bGhPaU03eDB4dE9uWGhEQnNGdVE2eEtIMnZUZE83bjFXMGduajUwZm1qdlF0c0ZOSEpybFFLRkFtdHhqTlJlMlNMYmR6Tll3bngtUFNsa05fVVZyRmlPaUJUa0xGMVNhcFNqUXU2eGcyd3M3WllOQTZ4Nkh3RHdXUmVSV0M1X2xpM2xtRzZ6eU11UzVxdEMzWXltcF9hSlJlSkNXcDRrSW9vaW1BN1VEWDdNMlFGcWVoSGl5Zm91R3JuTEYxZw?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92373,
-    "lng": -43.94537,
-    "hora": "13/03 04:00",
     "recente": false
   }
 ]
