@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2026-12-20",
+    "titulo": "Incêndio atinge área de mata em Parintins e mobiliza bombeiros e moradores - G1",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXJjMUdBUFhzcFJhNm1CYmg2X3FUeHVac3BOSGNBdVFBYklxYS1PN1FqSnlSWGwxclktcU1UT3VCUlpkUGZRM0t4NjVEb05yN0gwZ3EzTFY3UmE5QmRlSEJ6Qm9uYUNEWG9SS1B2RVNjV0YweEE3aUlGbW9JdGtQVGd3MHhjOTdzY1F4WElOZVRQcFBBWWNYaW9MOVJmRUIyNUZ1aURSRlFqWGxiYy1fNTI4RVYyZ2tyY1o1ZnA3MkFmVGY1UmJB0gHWAUFVX3lxTE1rTW0tQ1BMV2lUQmtPajBWSE01LWRuMHM4UUNiSk1wS01pRkFuekJZZ2tNWW5XdjE5eC1nb1g1WXdxMmxaRnM5Ml9hWlEzc0hxaXZla0RVajFJNTF6OG02LTZhX1dlWTh1eDBxWTNySXlSTllDbVJoTmFmdkVFSjhfWjFMUXBkN1BqemxYUlVJN19jaUsybjZ0bEoydUhFZGh6UVJudHlPcGtIc0E1eTFQYXZjN2xjNVZpMlhSdmp2cUZXcXNpQ2ZiTmZxckoyT1phVjhtWmc?oc=5",
+    "local": "Parintins",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.85028,
+    "lng": -43.91899,
+    "hora": "Há 2h",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-20",
+    "titulo": "Incêndio do Expominas é controlado após atuação imediata do Corpo de Bombeiros - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSEVRT29rM0MxRVJlWnlQaWhrbzFZcWxLajA1QjlrYzdGS1M0U0E5Qk5tRkY3T0d3azdqYXZVazhvZjhZcUpTajVBVXNUdlI0bjQzcEY2TGRXaGd1a1NUN2lLRHU0eDctZXNCYXpCdUUxNFF5eVZtcnlFWHBDTTdyckp6c1p6UDl0LWt4UThfQjZ0Z2o2Q3ZwWGM1RnlicVpRdVBmdkZUck9Gc0R1YkhmdHJkcDBsRGgxc2doWVRPTWxKYlQ5d2F1TzVvQmNKX2R5Qjg5U0JSSQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92938,
+    "lng": -43.93607,
+    "hora": "Há 20h",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-20",
     "titulo": "Temporal em BH deixa carros submersos e mobiliza resgate de 10 pessoas - Metrópoles",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaU10TDFMb2hjLWRhdXBvOWliRG9MTEd4ZTVtZ0U5UkpaTjR6LWo4SG1lZkp4RjJmQklzS2Y3Vm1YdlhQMW9kSFczOGc4SnNzaGwxODgyUkdFUnp3Ylk0WkdPTjhZZnRRcFRUNkJKbVA2TXVLX3pMZlhQN0k1WXdWa3RmYzFRTTNIelVlWktZVElxUnExV290UlEwWTlJd2RBOEk5NWxMbFVJdzJlRHQ4?oc=5",
     "local": "Minas Gerais",
@@ -6471,32 +6497,6 @@
     "lat": -19.92264,
     "lng": -43.94305,
     "hora": "07/08 04:00",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-17",
-    "titulo": "Incêndio em carro no Centro de Lavras foi controlado antes da chegada dos bombeiros - Lavras 24 Horas",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblR6Uzh1SC1JNzNBekhjRGc1TmhBcEtHUndWVVAyMGd1Rm0yaDNpVjRzMnJCVUJXVGxueWV5ZzduMDgzR1hfWUpFRy05dE0tVmFaMm9NZ0xhemltcWZkWHVyOFpZdzdkOE8xTTA4VE5yTGhjOWhVc2ZYLXgydTE0dTlrRnZGcHZfcDdJWGtTUHp0c014SVdWTnZsdU52SDY4cVVlYlVFOVY0c1BvVnB3NFRLcUZ6Z2lNQUZmMF9wVzVsUQ?oc=5",
-    "local": "Lavras",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -21.24282,
-    "lng": -44.9987,
-    "hora": "Há 4h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-16",
-    "titulo": "Cadela e quatro filhotes são resgatados de manilha de águas pluviais em Pedro Leopoldo - G1",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGZ4ZkExUTFFU2tRWnJRS3VMVU96ZTkzOFJVYnE3b3lNaE41ZlJ0V09Cd1dKVjJObzVhUVVTeHNycDlOd0stVGYzc3c3MThFaTRPYUp3OUJ6VF9RUFV1Qm9SckxacjRMSzlLdU9FWF9QaGQ4UHY0YVJySU9VQ1c1MlUydXlybG1aVW5Scy1EZ0lDWWJmS3hUVEdnVlVyQzBCYUJQUGlLbXRFQmxMNkxjQm40UkJxQXZfMHpWY3c0dnMzb0ZHS0FFNFF4eTMtS0M3YnpMV1ZMTmFkMWRtMDRCd1ZmNmhpdXVRZDlMa29qS0XSAfABQVVfeXFMT0RmeGZBMVExRVNrUVpyUUt1TFVPemU5MzhSVWJxN295TWhONWZSdFdPQndXSlYyTm81YVFVU3hzcnA5TndLLVRmM3N3NzE4RWk0T2FKdzlCelRfUVBVdUJvUnJMWnI0TEs5S3VPRVhfUGhkOFB2NGFScklPVUNXNTJVMnV5cmxtWlVuUnMtRGdJQ1liZkt4VFRHZ1ZVckMwQmFCUFBpS210RUJsTDZMY0JuNFJCcUF2XzB6VmN3NHZzM29GR0tBRTRReHkzLUtDN2J6TFdWTE5hZDFkbTA0QndWZjZoaXV1UWQ5TGtvaktF?oc=5",
-    "local": "Pedro Leopoldo",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.62042,
-    "lng": -44.04036,
-    "hora": "Há 18h",
     "recente": false
   }
 ]
