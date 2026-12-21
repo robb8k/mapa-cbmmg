@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2026-12-20",
+    "titulo": "Acidente com três veículos deixa sete feridos e motorista preso às ferragens na MG-050 - Notícias de São José do Rio Pardo",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1RxUXFyNHExaGVrWTBQcnMyc0VyeHB4cGI5TVRBOFp2THRKellSSXZTVHdXQnNnMmJhTVE4SkVJckJockVxLTNBTGlsZkk1VjhQQS0zbW1oZ1NtVGxfV25sdVY4NzktcXVOSVVuVzN1NHdtMjVTdEQ1THJXZGc1MWNRT1VpMG1KNTAwemlTOEswOW9tTi1fSUtPblVkTzdlQ3g5NFZqYTJBNTJLbHQwYmI4aE14VjI3?oc=5",
+    "local": "Trecho MG-050",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.15963,
+    "lng": -44.92534,
+    "hora": "Há 8h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-20",
+    "titulo": "Caminhão desgovernado invade casa em Elói Mendes, Minas Gerais - Correio do Povo Penedo",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWZUaUtxVHVlVVg2R05PNExYcFVsaENCVmpNSnAzZWVpVDc5aXhXSWpIdDlMdkI1ZDdnV2hub0h0RzdBcy1acUh4ZG51YXF6bUpJS0hDM2hGbEhaSC1tRnVKMFpFRWJieWh0a2hjVlhxNHUzVzl1TGcyZ1FaTXVLY0dXeTBEMUFmQktTLTBrVkpWam5XY2FZd0gzU0hIckZVM3RrQkZwVXRjQW9lS2Vndi1R?oc=5",
+    "local": "Elói Mendes",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -21.60346,
+    "lng": -45.5895,
+    "hora": "Há 10h",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-20",
     "titulo": "Incêndio atinge área de mata em Parintins e mobiliza bombeiros e moradores - G1",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXJjMUdBUFhzcFJhNm1CYmg2X3FUeHVac3BOSGNBdVFBYklxYS1PN1FqSnlSWGwxclktcU1UT3VCUlpkUGZRM0t4NjVEb05yN0gwZ3EzTFY3UmE5QmRlSEJ6Qm9uYUNEWG9SS1B2RVNjV0YweEE3aUlGbW9JdGtQVGd3MHhjOTdzY1F4WElOZVRQcFBBWWNYaW9MOVJmRUIyNUZ1aURSRlFqWGxiYy1fNTI4RVYyZ2tyY1o1ZnA3MkFmVGY1UmJB0gHWAUFVX3lxTE1rTW0tQ1BMV2lUQmtPajBWSE01LWRuMHM4UUNiSk1wS01pRkFuekJZZ2tNWW5XdjE5eC1nb1g1WXdxMmxaRnM5Ml9hWlEzc0hxaXZla0RVajFJNTF6OG02LTZhX1dlWTh1eDBxWTNySXlSTllDbVJoTmFmdkVFSjhfWjFMUXBkN1BqemxYUlVJN19jaUsybjZ0bEoydUhFZGh6UVJudHlPcGtIc0E1eTFQYXZjN2xjNVZpMlhSdmp2cUZXcXNpQ2ZiTmZxckoyT1phVjhtWmc?oc=5",
     "local": "Parintins",
@@ -6471,32 +6497,6 @@
     "lat": -20.29741,
     "lng": -45.16176,
     "hora": "Há 7h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-15",
-    "titulo": "Uma pessoa morreu e outras duas ficaram feridas em uma batida entre dois automóveis na BR-267, perto da entrada de Monsenhor Paulo, no Sul de Minas, por volta das 18h30 de sábado (14). O 2º Pelotão do Corpo de Bombeiros (CBMMG) de Três Coraçõ - Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdTBrd1JNalZiTmFoR2NZUlM0eTVWYXRmcklJOG9UY3NWVEhzQnpoajZrcnBXNkVzRnJBVUNET0pHVmVHYWx0VUktN1ZHeDlkdmc?oc=5",
-    "local": "Trecho BR-267",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -21.76936,
-    "lng": -43.32948,
-    "hora": "15/11 10:10",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-08-07",
-    "titulo": "Histórico do rompimento das barragens da Vale na Mina Córrego do Feijão | Pró-Brumadinho - - Portal MG",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFlnQjZ2Ml9fSUlmcC0tOG9hanZ1ZXlHUFpNcl96ZE9GTk5DcVlkcWJHWlJCSmd0VlhidC1CVE9iZFowNjJlbW1YSHNibFJtU2cwSTRoemlfT2RheHlwVkN4S0RmaS1JYlBVdTBaMkRfOWJHUnRDdWFyeFp4S2Fnc1V2TEc4cWp0ZGxFR2ZaNVZ0N3pwRTVtRkVCNEE5eHVzejZzVmVyNEx0Z0hMRE9PcVdXc3g0UQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92264,
-    "lng": -43.94305,
-    "hora": "07/08 04:00",
     "recente": false
   }
 ]
