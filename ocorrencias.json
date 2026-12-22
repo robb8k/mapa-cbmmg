@@ -1,6 +1,32 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-22",
+    "titulo": "Bombeiros homenageiam sargento Promovido por ato de bravura em Minas Gerais - RCWTV",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVQ2M1Z2WGt2eVVLakVaSWI0dFQ0ZTFwSTduY3FkWXdqUUNlOU96cG04NnRydG9nNlhrMWU3NFNJZUNXRzAxb3ZzMTdtRHpVaHhPQzV4aWY5Y0NfR0UwNGFIY1VHc1FJS0NtOHVHSnJvdzIwY2g3WWVMMm5NWURxcFA0Tms3VEY3WkE1Vi1UTGEyVmc2ZEFQZW84bVN2eDdGN0RZcktEVEZLSjVS?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92707,
+    "lng": -43.9348,
+    "hora": "Há 5h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-20",
+    "titulo": "Acidente entre carreta e dois carros deixa sete feridos na MG-050, em Piumhi - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzVnaGVrdmY3WUpGa0Z6R0FPY1FkUW1KODcxTWM1UlhWR1kyVkhEYUdYbGVOR053VlRaZDdiem0zcXV5R3pOOWh2MzZsLTRHVHNFUVczd2tQblJLZER4VjNPUTQ4d2JWbllPVUJNcHJQYVdPTEhGczgyazBYWS1Qdl9aWVQwQWdvdmJYcXQxZzc0LUpYQVdJZWZRTlFXVFg0N2o3dnV6eXk1d0VyYTBHNGs0SXcwVmstLV9faFd0cw?oc=5",
+    "local": "MG-050 • Piumhi",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.4817,
+    "lng": -45.95592,
+    "hora": "20/12 18:34",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-20",
     "titulo": "VÍDEO: Corpo de Bombeiros recebe novas viaturas e equipamentos para atender à população - Agência Minas",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzBnT29KREZxTEZ6SE5hbmJOamMxd09SN19aUGd2QW5JbHdkaG14ajNZMmlRRlZTaUkybEhHemlXeVJhSV9wcWI0VnhhV2hFSFhIcTFMVHhlekN3VHdUd3JPeUQzSHI5M2J6X3AwV25VN25KMlpYQndUb3QwWFNNMDA2eThpbVFrZktSamo0ckFuSU1sXzR6dXBMOFh6N1ExWEdqbVdnZHRjdldPQVZzWVIwb09iVWRPd1QwTE1KaFhjdzM4YkNoWWxqaWl1ejlYREFaUUpkeHBrZXRG?oc=5",
@@ -6472,31 +6498,5 @@
     "lng": -43.35179,
     "hora": "24/02 05:00",
     "recente": false
-  },
-  {
-    "id": 506,
-    "data_dia": "2026-11-20",
-    "titulo": "Ônibus com 18 passageiros é destruído por incêndio na BR-381 - Estado de Minas",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmMxRWZtZUxfWmYtSHRabDV3cnR3RmpKZy1NclV0NHUtQlg1ZlhHYXBSOWtGOXdCU1d0ZE82aXpwcFpEeHhkMldQR0dRa3hBbVJHZ3VDNFlYeDJpalZZZjJ4VXpqQTBSSkdmVHhlV3E0OTU5cDVYZ05DQm8yZGpEYnByWGM3Y1psLU1PWHpDTzM2TjdVZ1hmenNYaEs4WEtKMU1IenBlQ2w2N1FyM0Ew0gG0AUFVX3lxTE5aT0JjQ3lyak9EUXc2TzVqc2ZYdEVoa3IwNEFtU3pwQTFSZ3hsU2MtTlRtb0NYMWRONzZzNWpzRTZfUzFVRDduVzRtMEIycmFJZzlyTTVOZ0Y1andxekZrSEg4WWY5MmJ4U21CSHNpOGFiNFJCTEpKcXdHZVIzZkRPYU9lZ1BrSmloRk1DTlloX3ExWWpLQ0F3Sm05TkItOFFkQWg3NEJqUElUenZMWG8tM1dBQQ?oc=5",
-    "local": "Trecho BR-381",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.85296,
-    "lng": -43.8891,
-    "hora": "Há 10h",
-    "recente": false
-  },
-  {
-    "id": 507,
-    "data_dia": "2026-11-20",
-    "titulo": "Corpo de Bombeiros debate normas de segurança e combate a incêndio em evento - RCWTV",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0s3VS1nd3d5V0NRdmliQl9RWFdzdm85YUlWaU9MVkNEQ3VxQ0Q5RXBfd1F0ODk5U2o3Z29pYWxSRDhLNkdFSnhKWWRRNHJYRGlPOUZ4NDA1ZVJ1ZG12TENXRk1KX3JWV0RVS1ZlMjhqZ3pzQTZqaUNkcHJTdy1qbXQwaHJzUHBYM2Z3akJsNkswOF9xQXVoVDBjQXVQMDF2MkItOGcyUEgzNFVpSEE?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.91995,
-    "lng": -43.94374,
-    "hora": "Há 57 min",
-    "recente": true
   }
 ]
