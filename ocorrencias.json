@@ -1,6 +1,32 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-20",
+    "titulo": "VÍDEO: Corpo de Bombeiros recebe novas viaturas e equipamentos para atender à população - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzBnT29KREZxTEZ6SE5hbmJOamMxd09SN19aUGd2QW5JbHdkaG14ajNZMmlRRlZTaUkybEhHemlXeVJhSV9wcWI0VnhhV2hFSFhIcTFMVHhlekN3VHdUd3JPeUQzSHI5M2J6X3AwV25VN25KMlpYQndUb3QwWFNNMDA2eThpbVFrZktSamo0ckFuSU1sXzR6dXBMOFh6N1ExWEdqbVdnZHRjdldPQVZzWVIwb09iVWRPd1QwTE1KaFhjdzM4YkNoWWxqaWl1ejlYREFaUUpkeHBrZXRG?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92687,
+    "lng": -43.93525,
+    "hora": "20/12 11:19",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-07-21",
+    "titulo": "Defesa Civil leva conscientização sobre prevenção de incêndios ao CRAS Ayrton Senna - Prefeitura Municipal de Colatina",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQjNXNW5Fbi0xdDlHVC0xa1A1YURfczlLdU1FTDJWeC1MOHFfMGxaWkNuNGxzUzc3LXdDN08wbHdGQlZrdWYzam1YcTZlZWFrOFRselg4a0F3WnF6TDQ2S1JrWkZHZ05tX1VDaVExY3Q3b1BRSTRUSnpHWE4xT0tNSzU5SUxDUnhkNFg5ZWZkVHRCZ1RqaXFVV1dQRF94X056N1dFOVlmY3Nuem9ZWFNsT29Ub0lBV1ZNaFlBMC1fcjZ2SnZyYVBpdndEVGtpdEhsc3prSHJnbmxNaTA?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92834,
+    "lng": -43.93309,
+    "hora": "21/07 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-21",
     "titulo": "Afogamentos matam 3,2 mil pessoas em Minas Gerais em 10 anos - Metrópoles",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWMzMXFPVzJfeFROdXB2VllZVTNYS0NLZ1NBX1l0SnI1cUtGekd5VWtBWjZ2aFF1Rk5zYzh4bnVadjJZQXZfYmEwU3pmNGV3cmptSm9IdXpwZjdIUFQxOTBqU1ByV1pQd216T1pLOEhza05HWkI2Zl9rRGlVeTlNTXhGYnRybWg5bERCc3ZsODJJTUt0TTl3b09JSlhSMldJQWc?oc=5",
@@ -6472,31 +6498,5 @@
     "lng": -43.94374,
     "hora": "Há 57 min",
     "recente": true
-  },
-  {
-    "id": 508,
-    "data_dia": "2026-11-20",
-    "titulo": "Pessoa fica presa às ferragens após acidente na BR-262, em Bela Vista de Minas (MG) - Plox",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vZWE0YnN1RFNiNDlwNTR5QVc2R3o2bzJ0aGJrTm1MYWdyd1BQU1M5d3MtY19VSnliQV9taWRBZzlvWnc2eWthck1FMVN1MDZyY2tFOG5YYWNBZmgtdG13bHhNUlRmTWkxdXpkYjBWR2JaUVFrS2gwVDBFbw?oc=5",
-    "local": "BR-262 • Bela Vista",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.89145,
-    "lng": -43.8058,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 509,
-    "data_dia": "2026-11-20",
-    "titulo": "Acidente entre Onix e Fiesta deixa quatro feridos na AMG-0105, entre Prudente de Morais e Funilândia - BH 24 Horas",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVm9CcExScE81T1g0eVVCb2ttN3pkZEItSVVoTUhqSHExQklIT3prYzZablU2VmNwajhtVFJHTmY3WXJ0YTRhV3NPNld2WG1Wc0Nrc05Vc0psMEZCLUFJMTJUemtrYmowTHhPWlI5cnBDM2xqUWNKaDZOWW03V2d5V1EwakdoRk1aVlp6ZDdTYnAxNnFsSDdtcmVGTlU4ZkpQV1BfX29rY3FyM1lVdlZBXzFLWEFvNnYxNWVlOXBfVmp4aWU1NTI2OGRES3lVRUtlOTZKZg?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.92475,
-    "lng": -43.94571,
-    "hora": "Há 4h",
-    "recente": false
   }
 ]
