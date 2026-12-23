@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-10-27",
+    "titulo": "Bombeiros dão início à operação veranico na represa Várzea das Flores - Agência Minas",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVdjWnA3X1UyT1VEcVZqNmUxSDBxNG1sTmxqalU0WC1rZ01EdEd5bDdURTF3RVpIQXB1STZyODdKUW5LV3VZMmEtMnhFc1FPMHJfaDQydWcxeEdULWUzVUREQnBneUR4R0FhT1NWY3hoR2hhamVMSzJQcnJnM0Y3dHlmUVFjdThrMGQyRUhSMGExYWNkQkZVN0hRMHNNWEtEQmZqYlZRSTFWMXVzZXI5TTAzWmhuUEJYb2c?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92884,
+    "lng": -43.93583,
+    "hora": "27/10 23:43",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-22",
     "titulo": "Bombeiros homenageiam sargento Promovido por ato de bravura em Minas Gerais - RCWTV",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVQ2M1Z2WGt2eVVLakVaSWI0dFQ0ZTFwSTduY3FkWXdqUUNlOU96cG04NnRydG9nNlhrMWU3NFNJZUNXRzAxb3ZzMTdtRHpVaHhPQzV4aWY5Y0NfR0UwNGFIY1VHc1FJS0NtOHVHSnJvdzIwY2g3WWVMMm5NWURxcFA0Tms3VEY3WkE1Vi1UTGEyVmc2ZEFQZW84bVN2eDdGN0RZcktEVEZLSjVS?oc=5",
@@ -6484,19 +6497,6 @@
     "lat": -21.4068,
     "lng": -45.83251,
     "hora": "Há 7h",
-    "recente": false
-  },
-  {
-    "id": 505,
-    "data_dia": "2026-02-24",
-    "titulo": "Fortes chuvas deixam 14 mortos e 440 desabrigados em Juiz de Fora - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMzJKZ0dkbFhiVG15VkZ2R0JscU11WXpGdkkxVV82RW1mUDZsTHh5czlPVFk0Wm5SOHVZV0FaakVwQ0NHd2VDMVAwMmZ6c3NkSjlTZk9DWkktbUpTajhjd1I0Ty1FblYzRkUtNmZCVEZoNU5lMTVfMjZMMGk0VWdVdk1uc1JxdDBCU1AxWGFwZ1ZGcjdTanluZ3EzbGhBWHlnYzNoSHcwMjE3enZOTTI5SFduUWdPY1VDLWlIbGxpdU9ZNE94My1pMnVKd2FoaDU5VU1wbU8wZEluNXQ3MWc3elh3?oc=5",
-    "local": "Juiz de Fora",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -21.75859,
-    "lng": -43.35179,
-    "hora": "24/02 05:00",
     "recente": false
   }
 ]
