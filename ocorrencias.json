@@ -2,6 +2,19 @@
   {
     "id": 501,
     "data_dia": "2026-12-24",
+    "titulo": "Um jovem de 22 anos morreu após sofrer uma descarga elétrica na noite de quarta-feira (23), na zona rural de Itaúna, no Centro-Oeste de Minas. O acidente ocorreu nas proximidades da rodovia MG-431, no bairro Universitário. Segundo o Corpo de Bombeir - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jaXhLS2xianJzQ25qMWZ4Nkw4c0dxcHAwTzdPSmVLbGlUaDBSbXZKOUxTT0xqd0docHk2NEkzUl8xcDU5cld1N0Vpa1VLTjVXOVE?oc=5",
+    "local": "Trecho MG-431",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.09466,
+    "lng": -44.56407,
+    "hora": "Há 6h",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-24",
     "titulo": "Carro cai de viaduto de 40 metros em Minas Gerais - Correio do Povo Penedo",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1YwcjNILTIwVkJBUFVRWHgyNVg2RTFWalNpcld5MGdzR2s4Nk9Yc3NBUjJYZ1NZOFJ3RXE0OWFaRlpCYnN6aTV0aHdtN20zUkRwbDlGZnVQZC1yTG5EdnJkaThVSkFWbUwyUlg0M0tJTVdSQmZWV1FiMnBGYlVVNUZ5TWQ4WFN1cnNsVWF2UE0xb1liZGhzVFFLS0NFX0xtTmc?oc=5",
     "local": "Minas Gerais",
@@ -6484,19 +6497,6 @@
     "lat": -19.97146,
     "lng": -44.20578,
     "hora": "Há 2h",
-    "recente": true
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-11-22",
-    "titulo": "Uma pessoa morre e outra fica ferida em acidente na BR-381 - Jornal A Notícia",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ01FXzJOWTA1cVd0NEtfUWktRnJubjRuVEgtYVZTWnBDOXlDOEpyT3FyaDZLNFMxa01QUzNuUDFReG1MMlNpMUJESUNDTnhDYXpsTWdKMlpCbE44Y1RVcFRLbUdZVXdoYWVoWFcwOF9QWlNjYkVWcEtVeFZfZW1zeTZPUWZjWTBhZXBPX01XYURWSlJoMTQtQko2RkJvaDk4aG1DTHRsOXRTbHJC?oc=5",
-    "local": "Trecho BR-381",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.8651,
-    "lng": -43.92625,
-    "hora": "Há 3h",
     "recente": true
   }
 ]
