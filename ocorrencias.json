@@ -1,6 +1,32 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-23",
+    "titulo": "Servidora morre 2 meses após queda durante evacuação de prédio em MG - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFlmRVBvRFg4dEhveHc3eUZNMTVoSTVKbzhROXBJU3JyRmdXUW9rMTdUQmktWEkwUGNjNklaaS1oMkRPV19RSFZOVVh2Sm9Qb05YTWFjYk0zV09teW1Ud1p6c0U2SFpEN2dUcG9xTmg1RE83bTF6UVNsbmhnMEZYc1lIaWQ0cElIaGVrODgtNEU0UWtiZEFhcjZlUkNLMG9OSjBFcUZTeHY5YWtZ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92876,
+    "lng": -43.93715,
+    "hora": "23/12 16:07",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-11-21",
+    "titulo": "BOLETIM INFORMATIVO Nº 01 - CHUVAS COLATINA - Prefeitura Municipal de Colatina",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcmpjNVlpLTZxckRIRFdKcnIxWS1MT2tkV3Z5cTY1SmZmUTA0akhseV91TzE4VmZyOFBWQXdhZGJSQzZjV3g4UjN2X2Vra21nY0RDM1RxTWVFbXM1MGdjQktETC15M0trVGJORl9LeWxQNmw2NDNDaUlIVDJSYm9TVG9ZT0xkT3hRelV5eHdJaEIwaHo3Z3U4QlVlRXF6X1ZpY0o0Yg?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92654,
+    "lng": -43.93314,
+    "hora": "21/11 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-06-26",
     "titulo": "Bombeiros de MG integram missão brasileira de ajuda à Venezuela após terremotos; VÍDEO - G1",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkJpSThLN2pVRXR0eVBnM3AzbXI4M2JFanI1NjRmN05KTHlsTU1xUnlfNlBqclFNUEtYYjRqZkp3LTJ2VEpOWjNTd0QyTTZsSzZxLUMwb0N0VV9wZG15ZFpHM2kxekpoLTJPb2hIa1ppNHU2amhlWWFsemloeWltZnRhTExEaUVQV0pCQm5lZUltbUxPTjZPNkhwbjhaZTAxUUdjZEQzZmRvZW9XeEsxVldSZGdQbTctRkE0VUYtVmMzbnRUZV9NWkpLcVR1MVNWY1BhVll4RS1FTlRUSVlUMNIB7wFBVV95cUxQdzRtLXhMMGRGbnd4QnNyRG5tc2I2VHhYSzZDVHo1LXlwWmhLSjRiX3RTOG9lV1M0emdETGdUb1FrTDF2QzJFNzJRUnFMV2FiRmNJcmM3T2E5MWRFTXlvY2pKbnduZ3lpQ1FQbERNT3dUWnlGbWhXUndYZkN6akFSTm42VDZTOFlCZEpkSW5fa2hEb1BmbTlwR3pZcEE3N0IzNUV2R1hHazdCXzJFOEpxdW9PQ1p2N3RKQTRPT3VNSkpJZG9xeDZDMXZJaDVQcGNINnFjU0MwZ2w3dHlhSE5qTXJITXEteU1rc085TjdqMA?oc=5",
@@ -6471,32 +6497,6 @@
     "lat": -19.92226,
     "lng": -43.94642,
     "hora": "Há 1h",
-    "recente": true
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-23",
-    "titulo": "Bombeiros combatem incêndio em veículo no bairro Urciano Lemos - Araxá Agora",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGJIeHJnMC1Id2dlbGNTX0txYm9ySTVLLWNMWWRzOHUxY05WbGREb2ZCeVg1WjBBMjBsVjNka0x2ZEJZU25fQ1RRa3ZHSmNZWl9pTXJLWm15NFB0ZnlKZFVGb3AyZHlVeUhfYWctdk5UZk9obG13Snh0RkRDU1RERmFCSzNDbFVuWmcwQ2FzOTFhSU9HLTBxak1fZ1ZMUHkwYXc?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.91995,
-    "lng": -43.94436,
-    "hora": "Há 4h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-23",
-    "titulo": "Caminhão bate contra clínica em Belo Horizonte e mobiliza bombeiros por risco de desabamento e choque elétrico - Tecle Mídia",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVXB2UGNSNFpXRXhreVpiNHJZTER4bDhFMS1yOVZnaTdRTXY4VFRQcDB6ZklJeFlTMXNHSDVLSXBDNXBBMkktTjNHQVpwVUpSZzBiVk1UV2tmT1lobXNydWdLZXdJVzBnZFRSWlZzRWM0ZF9PYktWRTBJRkVFVlduV2NJNHZiSVpnbHYtZDJRNHMyd3V1QUMyTnVqY0NENjd5eHp4NFVtS1l4VUdOcy1qQU82QkxWNzV1Qnk0aUFuRmQxTzFQc0dVVzhwTTlQYnVfRlo5N2p0b28yODZNMWc?oc=5",
-    "local": "Belo Horizonte",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.9217,
-    "lng": -43.94456,
-    "hora": "Há 2h",
     "recente": true
   }
 ]
