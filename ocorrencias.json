@@ -1,6 +1,19 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-06-26",
+    "titulo": "Bombeiros de MG integram missão brasileira de ajuda à Venezuela após terremotos; VÍDEO - G1",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkJpSThLN2pVRXR0eVBnM3AzbXI4M2JFanI1NjRmN05KTHlsTU1xUnlfNlBqclFNUEtYYjRqZkp3LTJ2VEpOWjNTd0QyTTZsSzZxLUMwb0N0VV9wZG15ZFpHM2kxekpoLTJPb2hIa1ppNHU2amhlWWFsemloeWltZnRhTExEaUVQV0pCQm5lZUltbUxPTjZPNkhwbjhaZTAxUUdjZEQzZmRvZW9XeEsxVldSZGdQbTctRkE0VUYtVmMzbnRUZV9NWkpLcVR1MVNWY1BhVll4RS1FTlRUSVlUMNIB7wFBVV95cUxQdzRtLXhMMGRGbnd4QnNyRG5tc2I2VHhYSzZDVHo1LXlwWmhLSjRiX3RTOG9lV1M0emdETGdUb1FrTDF2QzJFNzJRUnFMV2FiRmNJcmM3T2E5MWRFTXlvY2pKbnduZ3lpQ1FQbERNT3dUWnlGbWhXUndYZkN6akFSTm42VDZTOFlCZEpkSW5fa2hEb1BmbTlwR3pZcEE3N0IzNUV2R1hHazdCXzJFOEpxdW9PQ1p2N3RKQTRPT3VNSkpJZG9xeDZDMXZJaDVQcGNINnFjU0MwZ2w3dHlhSE5qTXJITXEteU1rc085TjdqMA?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92945,
+    "lng": -43.93314,
+    "hora": "26/06 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-24",
     "titulo": "Batida entre carro e caminhão mata motorista em Pará de Minas - Rede 98",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemFZYXlIWnFNY2dQTXdmMWN2ZHg3eHFoeVNBU0I4dUhOZTVtVlNFYkdNVXBNbTREa1VEUFFabkNRSmVFNDh3MzJuZTNOS1hXOUZWVVc5QVpLSTdna2ZRejNvRUpQQ0xQV0JBaV9CX2M4aGw5YjIzMy1VNDBoaS16R3BmY0JKQVhwZVRCU2VKRnpDeVd0TTVMemhJb1c1TmxCSG9lNFZPb0xlUQ?oc=5",
@@ -6485,18 +6498,5 @@
     "lng": -43.94456,
     "hora": "Há 2h",
     "recente": true
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-22",
-    "titulo": "Batida parte carro ao meio e mata 3 em MG; motorista estaria no celular - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQekNjdGFxWElBZG1oZ3BnVlkxcy15c1lsVHhZdk91RDAtRTNtbnRUbDVCZFVTNm9RYVdfeEs0NlppcUhQNUFickRMNEJnR2ZTbHZCd0lNWU5yUm0wVWJRTmdJQ1I1b0RteFltTXo0WnJ0R2VTb2FRM2FWMm13R0tRR2E4czZPVmNKejdZS0l5NWJsX2F2V0VXcWkzM1dDUkMtZmxOclc1dzJhdzVBbjZF?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92538,
-    "lng": -43.94395,
-    "hora": "Há 11h",
-    "recente": false
   }
 ]
