@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2026-12-24",
+    "titulo": "Batida entre carro e caminhão mata motorista em Pará de Minas - Rede 98",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemFZYXlIWnFNY2dQTXdmMWN2ZHg3eHFoeVNBU0I4dUhOZTVtVlNFYkdNVXBNbTREa1VEUFFabkNRSmVFNDh3MzJuZTNOS1hXOUZWVVc5QVpLSTdna2ZRejNvRUpQQ0xQV0JBaV9CX2M4aGw5YjIzMy1VNDBoaS16R3BmY0JKQVhwZVRCU2VKRnpDeVd0TTVMemhJb1c1TmxCSG9lNFZPb0xlUQ?oc=5",
+    "local": "Pará",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.62424,
+    "lng": -43.23304,
+    "hora": "Há 7h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-09-16",
+    "titulo": "Bombeiros combatem incêndio florestal há 4 dias no Pico da Formosa, em MG - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUlXN19CV0d4WWJJQTlmTWx2LW1iYUxMRlROdlFfY1NDRmRfZXJTcUtPN3M4bEdac3hmTEdfaDlWX09jQ0VQRGZqd3JfM0w2cDJYWUxwQXZtVmc2ckpyazdySjk0bjdaQlRUMm9MQWkyUzN4RXo4QXA1bjQxU2V2VVQtbVM5VC1WQ21rVjduM0JfRDg0T1ZJeUNfajJGdE9RcUczTURfOHZ2M2tXZkEyelFB?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.93054,
+    "lng": -43.93779,
+    "hora": "16/09 04:00",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-24",
     "titulo": "Um jovem de 22 anos morreu após sofrer uma descarga elétrica na noite de quarta-feira (23), na zona rural de Itaúna, no Centro-Oeste de Minas. O acidente ocorreu nas proximidades da rodovia MG-431, no bairro Universitário. Segundo o Corpo de Bombeir - Instagram",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jaXhLS2xianJzQ25qMWZ4Nkw4c0dxcHAwTzdPSmVLbGlUaDBSbXZKOUxTT0xqd0docHk2NEkzUl8xcDU5cld1N0Vpa1VLTjVXOVE?oc=5",
     "local": "Trecho MG-431",
@@ -6472,31 +6498,5 @@
     "lng": -43.94395,
     "hora": "Há 11h",
     "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-22",
-    "titulo": "Poste suspenso pela fiação após batida entre dois carros em Minas Gerais - BHAZ",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSzFMY1VlVlFZbjltRWpNNV9hSDdDZGtPdUsyLTM0bVp2cldSUXBaUU9PbFNXcXk2M1ZHeVNKWHJxMmF2Q2hBYnBscHBUblNTY0NKS2hxSHU4eHlTVTdXTkg5cV85bUxycERocE9YQzZrSmVVTHJxcHhKV1U1N3BtYjJjdUZUTWs?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92008,
-    "lng": -43.94452,
-    "hora": "Há 10h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-22",
-    "titulo": "Criança de 6 anos tem dedo preso em roda de carro e é socorrida pelos bombeiros em Betim - Rádio Itatiaia",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPem1rQk9VdzFVRFduNzV5QWZLV0FFMVBKVFI0bUx0cmxvLXE2OTBuSUJ1ZWQxNzhfUXNIWnl3M3laZEtPd0NvUjNjMHFnbDRvWFUyNkJyR05SeDJmX0lxUm1yT2pRY2VFUFJOMENaUDIxc1ppWU1oTlhSSlktUVJMOUxqeDhtTm82MWdoVUh5b0FxZ3d2X0R2UVF3aVRqcDRzeldIX1hyUHlVVmRPWk9oUkFiQk1pdl91d21NUmRQVS03NjJYYVdqNWtWNlg1SFFf?oc=5",
-    "local": "Betim",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.97146,
-    "lng": -44.20578,
-    "hora": "Há 2h",
-    "recente": true
   }
 ]
