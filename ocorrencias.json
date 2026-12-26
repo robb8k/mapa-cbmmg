@@ -1,6 +1,32 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-25",
+    "titulo": "Acidente entre três carros deixa três feridos na BR-381 em João Monlevade - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUM1cldoOWhfVHRRRTFYQzhJV3VnWUF4Y01vQXVhRGpid0pMYTBJNGFxQmdGT0sydXVvZ1h4N0pYOFkxLThEd0ZsNUxBNXVmaTY5bGZmbW16SEl5d2FnTnFzdmM3WjBjMGNvOF9VaWRaMHVydGpUY1ZwSGlyandkQ0dyV1FBTkF1T1ZIQTROZDlpTW9zUDhKQXJLdTRtSmcyTFh2OUN5M1U3NXBTMjB5bVBzRzVPdktWUC02Sg?oc=5",
+    "local": "BR-381 • João Monlevade",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.84167,
+    "lng": -43.19235,
+    "hora": "Há 58 min",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-24",
+    "titulo": "Colisão entre moto e carreta deixa dois mortos na BR-251, no norte de Minas - Tribuna do Sertão",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObVltYlFJNUIwejliWS1pX0o1QjhnWjFWSmx3YTd4MGtZZHJXWERWVzgxVlZ2ZklXUEpIbngxN2dLaFZ2RFhFNmtTM0dnQVlOeWE5bUdBdTZJYlR1aW02LWdjMVMzNXQtR3ctX3E4RXBvOFhMR24tOGNtQWFSUk1LZHhXLUVjWmQ0bmZSUDhIUjNsSWZnWndzWDhkX2lsb3ljOGJOcFpJd2lrQl9saXU5MFhLUVFNWmR2bWFhWldKbHJRSHFOSUZQbmQ2Mi1URHc?oc=5",
+    "local": "Trecho BR-251",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -16.36387,
+    "lng": -46.90772,
+    "hora": "24/12 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-23",
     "titulo": "Servidora morre 2 meses após queda durante evacuação de prédio em MG - Metrópoles",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFlmRVBvRFg4dEhveHc3eUZNMTVoSTVKbzhROXBJU3JyRmdXUW9rMTdUQmktWEkwUGNjNklaaS1oMkRPV19RSFZOVVh2Sm9Qb05YTWFjYk0zV09teW1Ud1p6c0U2SFpEN2dUcG9xTmg1RE83bTF6UVNsbmhnMEZYc1lIaWQ0cElIaGVrODgtNEU0UWtiZEFhcjZlUkNLMG9OSjBFcUZTeHY5YWtZ?oc=5",
@@ -6472,31 +6498,5 @@
     "lng": -40.58645,
     "hora": "14/10 04:00",
     "recente": false
-  },
-  {
-    "id": 510,
-    "data_dia": "2026-10-05",
-    "titulo": "Um incêndio atingiu um depósito de material reciclável na madrugada desta segunda-feira (5), no bairro Nova Granada, na Região Oeste de Belo Horizonte. O Corpo de Bombeiros foi acionado por volta das 4h30 para atender à ocorrência na Rua Jaboticab - Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtSFZEQ2lUaVhFWWxJSml0Q2cxOG11dGV6UkYtaVJaXzBIU200M1JmelNTQVFNU0hBcUZtRWFSempoZjN0QndFM3hLZk9ydG5RcUE?oc=5",
-    "local": "Belo Horizonte",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92384,
-    "lng": -43.94726,
-    "hora": "05/10 04:00",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-23",
-    "titulo": "Carreta invade clínica na Savassi, em BH: 'Acidente poderia ter sido muito pior', diz bombeiro - Rádio Itatiaia",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVy03emtTTmdfMU1yVWw4cGxET1pNNUtRWjNtY3RlbU9yVXdEdjVTaTNUa0JDM29kdFU4THlLMXExekZBcTIwRHZad1Y4cWRUUVk4bVNFX21SY1FKMXpkeU8xVGROSjBHY2w3dGFjRXlrWFlIZlNuTjVsZ2hoMnFpcTFleTZKREpmTjhZbmxWejQxSzlmUlUteURuMGRKZUFNUXBlWHQwZDE4ejUzc2hsVFZ5NVc4VEhqR09xQ1pWd3ZlOU5saUo0Z2NSdk9VeGlxUmc?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.92226,
-    "lng": -43.94642,
-    "hora": "Há 1h",
-    "recente": true
   }
 ]
