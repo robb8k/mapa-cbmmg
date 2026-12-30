@@ -2,6 +2,19 @@
   {
     "id": 501,
     "data_dia": "2026-12-29",
+    "titulo": "Incêndio atinge casa no Centro de Araxá e vizinho salva dois cachorros antes da chegada dos bombeiros - Jornal Araxá",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTGhjVVg2TjZmbFNKZDEtT01GaVpwOUg0X0gzUjgyZ0pJNGpNdGpfMFgzVGdyMldURWpCeFgzdUxMcWhWM2NvRE5kcDdaMzBWOEFHWHY3aFFIcF9VRmZlaVNoUjZuYXN2SHdGTXBtdzhUd0VEb042QWZrOWlyTHc4OWlqSi0xbmVOV0ZnU3pjaTI5SjFyMldtcU9lOVBEbjYzbmpmUnF1NjJNYXBySmlLTnJfQTNTUDRrZUNTb0cxWXdObmZyOUM3Mw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.93128,
+    "lng": -43.93563,
+    "hora": "Há 17h",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2026-12-29",
     "titulo": "Corpo de homem é encontrado boiando na Lagoa da Pampulha - Estado de Minas",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXpVSkdpeEVxS1k5NzB0cnBTN0Z6M1VzTllfU3ZVSGJJNGxhcFF4NmNRSXg3SlVvc0h0UUpkU1JnOENjVktCaHFOTjZVa2FmRFJMMV9ENmNDcUZJNXZEQ2ZwMV9kbEFPVHV4U2V3MFpuVjVwMnJCdzNtTGpDSlYtbWs0cDlWUHhLWVlQbU8tYU1UbzVTUVpBTW53UjIxMTlTWnhmX25JTTVBQdIBrwFBVV95cUxQRm5ydmRmSExwY0EzS2taWENFLW1mZm9xUExBamdIdlRsX0xQNVh0aFR1SzNUbndxblR3OHM4LXdlcW1LQUhqNGU4R0VlUHhmdEJqU3lFX3NWWjVHcVhlWjJjN2xlMFlValp1eHJVanZTQ1l3OTZseHhlMmptZHI5WXJKeUtEb1FEQ2NNcEtTQ242Ny1yUUI3ZFhKNzhTRG5QakRaT1hxV0paYWxFd1E4?oc=5",
     "local": "Minas Gerais",
@@ -6484,19 +6497,6 @@
     "lat": -19.92441,
     "lng": -43.94556,
     "hora": "16/07 04:00",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-06-14",
-    "titulo": "Gás, tomadas e descuidos: bombeiros dão dicas para evitar incêndios - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFVnVVhld2Y2ck51X2EwQklTb1FqUjFoSVpzUmQ0bzhqNDJDTUhzZnhENVRzUEpua1E0d2x0NXVVdG15M1FMYWI3UHF5WmNwV3IwU05hWlhxdUVtWUdPX1BITElPYTJSN0Q3eEdXd1VIZVZqemt0VlFyeEROTFU4eFNId1NmUzZQRGVKdzZUMFE3cXg1eHh5WlJaaHZRUG13Qkgwd29TY24?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.9252,
-    "lng": -43.94369,
-    "hora": "14/06 04:00",
     "recente": false
   }
 ]
