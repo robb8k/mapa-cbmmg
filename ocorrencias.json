@@ -1,6 +1,45 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-31",
+    "titulo": "Vídeo: incêndio atinge o bar e restaurante Taberna Baltazar, em BH - Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTlhvUktscEg2YjN2X0VpSTBWdXFBa042aGFiMWFLdHpBMTJSNVpYbzg1eWRrSkpvV2hpNi1sVkdSbWNXX0l2X2ZfN01YYlV6SUx0OWVMVjZvNFAwdU9LWVFiYjROdUpCSXZuZklqU2VSNjk2UE53T1RkSW1oZFZSa3ZrZ08wQlBWUU0xSmZ4NXJQTGlYVUpDd3BEd081alhObW1HeGloUEhVem16QlpWag?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.93023,
+    "lng": -43.93286,
+    "hora": "Há 5h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-31",
+    "titulo": "Funcionário morre em acidente com elevador de supermercado em Minas - Estado de Minas",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWczMUZMZmYxaG5kLTRNNG16Wnl6eHNwQ2FudERNcFJadFltVVVPNzh4ZVo3ZV9tM2pJdmpmdDBqVlhiOXk0aU82NzNoWHRmTXJ4MGt6WGlrbzYyLVNqNHFnWlRIcEM4c1VqcWFXbEJLX3ktaTBpa0VlSk1BOE5uOURHcGIzN2ZNMDN2QzFldnJrWkwzSDdlWHpUSnRyMlBRRlRzU2ZRR1NILUp0T1IxNnpNc1lRS3pY0gG-AUFVX3lxTE4tNlktcWw3TTc0VjdTbWRsM2g2bDJqdHZHdDk0Z3o2eTFxYU9aQWEyMmpTRVVzeXlHT2JlTU8xVmNKbkJjRHE2UzZoak81bTBHM1hPU25xWEIwV2ZUejBPS05NemY3N2FzN3VLT0ZXZjhScEJnbkpWa1RxQ1NITUxONHAzbjNCa0hnYVNqeUM4aExfUk9uWmtKSnNRbXFwODVCSnZMNDAwQTRuVFE0dlRqV0JsYkdCOEZuVmNBM1E?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.92575,
+    "lng": -43.93531,
+    "hora": "Há 1h",
+    "recente": true
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-12-29",
+    "titulo": "Trabalhador morre após ser puxado por máquina em fábrica de cerâmica no interior de MG - G1",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdEZXRTFxOFY5d3ZacW1CbzJUa1JCVHpERDk0bTc0Ty1GU3l2eTB6SklaSGZlQl9aRmZBYWtHZUl2MU8zQURnVFdEbEYyM0VuSFBnOHBZSTFIMENVYW9PNDIyOWpmWWJtTThrR2NPX3llRkwxb1pNQi13NXFLaFVMQWR6emdIM0NUaXBiNm5FaktfVmNuT2JFUzJYOHNwWEs2X1Y1WE8tUmpsZHlBUTRBX1Z1b1ZyaFBjRmVUbWx4RW5MU0ozUXNCYm9vUmN5azBTQXZlVFkzQzdCTmZVWUVsSGhR0gHwAUFVX3lxTFBHZHY5cUVBZjQ3QmtOc1ktMnNGMDlTRXZWTXNYOUFOYzZhQlhmYk96NE1ENGNRRlMzSDBMSjBfb1hnbjczR2haeXZ5NGdSRmZlSWJvZm1ZelU5S2w4M3laUnczS2poWEtpU0RFMGllV2l4MjRTYTBwb0RfWEthcE1rTEE4cU5tMkNuS04zM1ZXenpjZFVPMF9haGhtMmdpSUhhd2hDVU9KWF9iLVcybHlveUR6ZWN2ajNMMzUyYUNIcU1yVTVaU1poWVdIR19JWER5S0hYZTEzdGpHLXZ3a3BhbzJzRGgtb2t4YUNfZWZqYw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.92693,
+    "lng": -43.93608,
+    "hora": "29/12 17:14",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-28",
     "titulo": "Bombeiros mortos tentando salvar causador de incêndio no Méier são enterrados: 'Morreu sendo herói', diz viúva de soldado - G1",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMVVfbnZodWZObVNZc3hvOENWd0E1LVBtdGZGNTc3MlNwejJmSlpwU09tREdWS05VYklEQUNvQjZpSWRXMDFMbUY1Y3NBMTZwVGw3MXN5TXd5WE0zal9VWGpQMDloMVQwWUZWb0RhNTE4QUtsRXcxeVpHdEdnOUxQSXc1TUtPQ0N3NkxZVWtENVZrTHZDTGpQd1YwM0NrQXpSSjNlTlo3NzlvUVlrMnNxa0xkRENsN0RiNGxMMDVoS2dEUjd2M0NYUElRWFR0X1RDV1VJUFN3aDlEaXM2V3p0eG5UaDdXRkJnaXfSAfgBQVVfeXFMT1M2c3lPSDZSNEVqRFRaU0p4eGt1blBvQU92LTVvVXVkVlUzQ2c1b1h2WHJOSXlPYVpNeHNQa19HS0JBMVZlMlROY1BFRGktNWRlTXZqRnU0VlkxU01ITVBSY21pZzJCXzI5cWFHcGdvUkVZc1J0d2Z0QUJ4RXVoYThCN3NJQ2tycUtYTE5vUm9HczVvSGNPMGtneDlZRGlhdDAtcjN0OWVGRW42dHA4bjhrNVdSVHY0SjFGTzFoZHllVFpQWnVoeXFYalNDamVITTdUZ2ZYaXJxRjhocXBHRVdEZmxGYVdpNVRFUTBoTXhBcGM1X1pWOUY?oc=5",
@@ -6458,45 +6497,6 @@
     "lat": -18.87357,
     "lng": -41.96817,
     "hora": "Há 13h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-28",
-    "titulo": "Homem de 57 anos é encontrado morto dentro de carro em lagoa em MG - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUxBdDVjYWhqS25xNEh1dkpTYlNyUHFieWl6MWdWcVd1VXh3TmtYX3g3WndOSHg0eGQ4bjQycE41MnFDMkVtVm5xRy1IWUZRWU9ac0dpS2dVOHVteTBkb2xpOFh5VGVFOHF3SVduSGdsUEpFNzk0UjdpZHFMZzNRc0VhY3hnLUxtOGJYeWV6VDE3UFRxQkxLaG92S2FJa0VmZVFUNTBkdDV6UQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "aquatico",
-    "categoria_label": "🌊 Emergência Aquática",
-    "lat": -19.91982,
-    "lng": -43.94724,
-    "hora": "Há 50 min",
-    "recente": true
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-28",
-    "titulo": "Colisão contra muro em Arcos deixa um morto e dois feridos na madrugada deste sábado - Portal Arcos",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdjJ0WWN3cDlFRy1FalZMazNCYUJqNWdlVWtvbzNjcl9FcFJFZEdvSXhKd2FHMzl2S210ZWdPWHpfZ2JMYnNId1U1cFB4bHVwTW5udjhPZkNNSXFzbmgycUpmSFdfYnF1QzNTdzVfcGZibloxa25maGtqOGttekY4aUhMdDQ1NkoyOXlIdzdydUp6ZmM5Sk4ydkZlRTFBR3lvcFJ0QWtPNFJtZnNuZDdjcERMdzE4NWRoUHRtR0NnSFFzTDZaTm1NNA?oc=5",
-    "local": "Arcos",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -20.28492,
-    "lng": -45.53976,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-10-12",
-    "titulo": "Incêndio em galpão de insumos agrícolas mobiliza Bombeiros por mais de 12 horas - Impactto News",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc0x4RzRmazlOdTJPVTd3aXFheTVSZXVINnBnVVE5SjdzNXE3RnZfbVlDbEtuTTFnMUtYNi01Z3phb0xxVU9HMlBEM3RZVlIxZkc3TEN1M2pJYnNZUWhXMXRSXzRuOEFxa1pCVjV0Y2dOYkpZLV85cHNQLWc3SHpEcnppa09wQ2tacDdfeHNxWVhWT2J0cTlEcElSb2NSYmdWSVNXcjZvTHhibFJhZ3B2Uy0wWXprQThaYUxfaXZDR1c?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92402,
-    "lng": -43.94488,
-    "hora": "12/10 04:00",
     "recente": false
   }
 ]
