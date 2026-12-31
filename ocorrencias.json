@@ -1,6 +1,45 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-28",
+    "titulo": "Bombeiros mortos tentando salvar causador de incêndio no Méier são enterrados: 'Morreu sendo herói', diz viúva de soldado - G1",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMVVfbnZodWZObVNZc3hvOENWd0E1LVBtdGZGNTc3MlNwejJmSlpwU09tREdWS05VYklEQUNvQjZpSWRXMDFMbUY1Y3NBMTZwVGw3MXN5TXd5WE0zal9VWGpQMDloMVQwWUZWb0RhNTE4QUtsRXcxeVpHdEdnOUxQSXc1TUtPQ0N3NkxZVWtENVZrTHZDTGpQd1YwM0NrQXpSSjNlTlo3NzlvUVlrMnNxa0xkRENsN0RiNGxMMDVoS2dEUjd2M0NYUElRWFR0X1RDV1VJUFN3aDlEaXM2V3p0eG5UaDdXRkJnaXfSAfgBQVVfeXFMT1M2c3lPSDZSNEVqRFRaU0p4eGt1blBvQU92LTVvVXVkVlUzQ2c1b1h2WHJOSXlPYVpNeHNQa19HS0JBMVZlMlROY1BFRGktNWRlTXZqRnU0VlkxU01ITVBSY21pZzJCXzI5cWFHcGdvUkVZc1J0d2Z0QUJ4RXVoYThCN3NJQ2tycUtYTE5vUm9HczVvSGNPMGtneDlZRGlhdDAtcjN0OWVGRW42dHA4bjhrNVdSVHY0SjFGTzFoZHllVFpQWnVoeXFYalNDamVITTdUZ2ZYaXJxRjhocXBHRVdEZmxGYVdpNVRFUTBoTXhBcGM1X1pWOUY?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.9305,
+    "lng": -43.93599,
+    "hora": "28/12 18:45",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-03",
+    "titulo": "Bombeiros de Minas enviam militares ao Pará para reforçar combate a incêndios florestais - BHAZ",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWmxGTE8xMGR1eEJBYVhnT3hjcDh6X1BxUjBFaXN5SUZBSHk3anR1TE4yd04xOVNWbkhkYVRKSTBsSC1lOUt6Q3g0TmJhdVZDNHdaak94RmRWLUFsZWRMNV9walpka21pZXpPZHhvSmdaQ3lJZlV3clQ5N3BaSU13YVZ6bjM0WURlVi1PcVhIMkVVNWs4cWRVQ3lQSQ?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.92994,
+    "lng": -43.9324,
+    "hora": "03/12 05:00",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-11-24",
+    "titulo": "Um casal e o filho de sete meses morreram em um grave acidente de trânsito na tarde de segunda-feira (23), na BR-135, em Bocaiúva, no Norte de Minas. O carro em que a família estava capotou na altura do km 401, próximo à praça de pedágio, no bairro C - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oc3R5M2tjYXZfeFFsRkw1Um9mNG9ITEJyc2RvWVdvaGVOTjc1MEFDOTN1ZExwSnFJcDBLSC1ScVVIUmZnd29OZ2VjaTRsMWYyYnc?oc=5",
+    "local": "BR-135 • Bocaiúva",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -17.46657,
+    "lng": -44.02872,
+    "hora": "24/11 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-29",
     "titulo": "Incêndio atinge casa no Centro de Araxá e vizinho salva dois cachorros antes da chegada dos bombeiros - Jornal Araxá",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTGhjVVg2TjZmbFNKZDEtT01GaVpwOUg0X0gzUjgyZ0pJNGpNdGpfMFgzVGdyMldURWpCeFgzdUxMcWhWM2NvRE5kcDdaMzBWOEFHWHY3aFFIcF9VRmZlaVNoUjZuYXN2SHdGTXBtdzhUd0VEb042QWZrOWlyTHc4OWlqSi0xbmVOV0ZnU3pjaTI5SjFyMldtcU9lOVBEbjYzbmpmUnF1NjJNYXBySmlLTnJfQTNTUDRrZUNTb0cxWXdObmZyOUM3Mw?oc=5",
@@ -6458,45 +6497,6 @@
     "lat": -19.92402,
     "lng": -43.94488,
     "hora": "12/10 04:00",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-09-03",
-    "titulo": "Com drone, bombeiros encontram rochas que ameaçam casas em cidade mineira - Metrópoles",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRFIzaXl4MTRHMHJQTmlZdERKUVZCQ2ZrNDE0QUZSTW11M0ZCRTJhbEREV3NZMmxzdVlJZVZRRnp3MHE1cU9fd1FRbGs5WmZJeVc4dVVxbFJvT2xFU0ZLLXkxUWIwaldUOFhrazlTWVFaYU9RSy1lN1FZT3ViM3F6VHlPdWVEOGJvX3QtcmJtdklNSGNzckhweWd4UWlqVkVJVmVndXY3eHpJSWFfUEx3UTB3?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92421,
-    "lng": -43.94556,
-    "hora": "03/09 04:00",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-07-17",
-    "titulo": "MG registra mais de 30 incêndios em vegetação por dia; Corpo de Bombeiros alerta para riscos na estiagem - G1",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZDhCX1JyN3NvNl9QX211bUhiT05IcTZZeGZUa3d2NnQ0VzdCRjFrSnhDYTdURmdfUGF2eTJQNDUxWkhKX2xBREhSMEVJbTBXcDNOUi00MzFwbDJ0dm1pbkJaZk9xbEo0NUJXSVJjeUFncXN4SVRjS25vRkJQbThOV19DQnVVVEdfRWxydjg4d3NyRW5OR3I2U0owaTE2MkRsUlBpV3dRWjU0ZHFWQ1gxVUt4elc4YzhXMm8zN3JLN1A3cTRWUDZJY0JFbVp2MEFPYmNKTWhqRmhqNXlhbzUySzhYWTZxV29CMjhfM3lR0gH8AUFVX3lxTE9IbGQ0eVF5LVJFdTAtY003anN3RHlmUlVkRFdOMUo4X25wX3hDaXdLVjNTeEVHajczamtwUFM2THp4UmRNUnlZUzM5MkY5NWFsUGVBeVdWeWxGMGpmNHpMUmswYlYzb2ZxQ08tY2M1ZEMtWlM1dndCTUlHbHd4Mmt1b0FZcmxJTUFLQjJrVlZzMWJCTWtsLUxvenFHbkwwb2ViN1RCdC04M2haRm16czdHdS1pODZoQnpLNW9zam9hUGM3S0cxT0xyZjExOWRqYUxrc3QxVkxjY0IxblFTWHh0S3dYTm1EdlJ1UmJKbmQyRG9HWlVseHNhQ3pJcg?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92326,
-    "lng": -43.94268,
-    "hora": "17/07 04:00",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-07-16",
-    "titulo": "Um incêndio atingiu um apartamento na manhã desta quinta-feira (16), no bairro Sion, na região Centro-Sul de Belo Horizonte. O Corpo de Bombeiros Militar de Minas Gerais foi acionado por volta das 6h44 para atender à ocorrência em um imóvel localizad - Instagram",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51aS03R256b2JyeGZXeTduUUZHVW9SSm5OYzVXNTcxWVhuQmVsQXRES1BPSWZZY1RBMWV4d1d0VzBaSFkyUmM5dGZ6b3B2bV9rdFE?oc=5",
-    "local": "Belo Horizonte",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.92441,
-    "lng": -43.94556,
-    "hora": "16/07 04:00",
     "recente": false
   }
 ]
