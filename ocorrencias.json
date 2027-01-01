@@ -1,6 +1,58 @@
 [
   {
     "id": 501,
+    "data_dia": "2026-12-31",
+    "titulo": "Um incêndio em uma residência mobilizou o Corpo de Bombeiros na noite de quarta-feira (30), em Ouro Preto, na Região Central de Minas Gerais. A ocorrência foi registrada por volta das 19h30, na Rua Escadaria Adjalme Vilas Boas, próximo à Igreja Santa - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycHRpX3ByU282Q2JueFk4bEVObzdSMVlTT1R5SUk4ZVI0OXBDcFZJYzJxTEF2bkhMTk1CUmRvUjNCTUMtVDZ3MDVuYUYwaVVFVVE?oc=5",
+    "local": "Ouro Preto",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -20.39492,
+    "lng": -43.70261,
+    "hora": "Há 17h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2027-01-01",
+    "titulo": "Se a água da cachoeira escurecer, Bombeiros de Ouro Preto mandam sair na hora nestas férias - Mais Minas",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRXdXM0ZHSnVhODI3UDA5TnFyNG9VUmtxNGVDdEhxWjY1Ynd1V1VqOTNYTjk2NTFOTXMyRE4xUHdtR2JCMkdtSktWX3VycHVWUVVlUjg4UXljVDF5OGZqWUtlZE9IemktbDJJVFdqNXpZVTJ4UkhEelFCMEVZMzFMaG16cElpMnZsaHktSFVMelZLdlp2UEJXYktuZDNYZ1NHM2hfSFpJcXAyYVFlaGNOTHdBVTQ4cTdBZW1vc0NvLWstdk1uRTRnRmNKZVAydFRwM0FYa0tR?oc=5",
+    "local": "Ouro Preto",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -20.3972,
+    "lng": -43.7018,
+    "hora": "Há 8h",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-12-30",
+    "titulo": "Um engavetamento envolvendo sete veículos deixou quatro pessoas feridas na MG-050, em Formiga, na região Centro-Oeste de Minas Gerais, na manhã de terça-feira (29). O acidente ocorreu por volta das 11h35, na altura do km 201, no bairro Quilombo, e - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TY0JyMjBKdlZBbG9QeE55THlPa1hpZkcyeTlNRFBHbzA4c0U4S0hTanNRN1ltS2tiZUhzX0VNc1VPd3d1N01kZUZySkxEVU44Z3c?oc=5",
+    "local": "MG-050 • Formiga",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -20.49986,
+    "lng": -45.67172,
+    "hora": "30/12 12:50",
+    "recente": false
+  },
+  {
+    "id": 504,
+    "data_dia": "2026-11-30",
+    "titulo": "Casal ilhado por alagamento é resgatado pelos bombeiros com sofá adaptado como bote em MG - G1",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTjYyY2JSZTlSWjJTV1pRWDh5Vi1nMmYzRV81MVpmS3doeU8wNF9BZE4tS284UkMwam9TSFBfX3NBVjJlcmtrbXh1TEU5dXFtcy02S3RwVDR4S2pNOGVCcUM0R0VmenhyRW5wd1NnbmZMU0xfSjlJYVQyRzg0UVo1WTZyS0RudEI4dXZkT1Y1bVhPVTZRcEVnSHFKVFBUeGlLNnozMU1nMERJSnptZVBIMDI4QUV4bTlEekxYbUhDZ21hRnpjZWNaUWF1WmxxVGZUcEpKb0hGM2pZZ2RFNlA0bjBaMDBpUdIB9AFBVV95cUxObTlLeU1TaDZDMXRrMUN0MUFscGZZRVJNaFhXamhuWWlMcDJSbmZpMU1kb0hmcTdWazdndjJUaDlHb1hXWTJMZFA0bS1jY0pBR0w2bkZDNVNmUVltcThlS3JQVWFmdEFjRTFsaEc5aXppZ2hibmt6dTlhWDdsNXFpMlZ2Yk1DQlNXeG1KX2RxdzVycXo5b2xsT1NCbktVeXg1UFg5R0JUNEljNWlWTGYtaU9lT3NYM0ltVEg2aWwwcGdWSWxkc05jSVAwU254UHgtcTk3Zy1jaXRWV3UwVUdPeDNtQmVYcjh1dUxVbThYWkRjcEp0?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92879,
+    "lng": -43.93708,
+    "hora": "30/11 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-07-17",
     "titulo": "MG registra mais de 30 incêndios em vegetação por dia; Corpo de Bombeiros alerta para riscos na estiagem - G1",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZDhCX1JyN3NvNl9QX211bUhiT05IcTZZeGZUa3d2NnQ0VzdCRjFrSnhDYTdURmdfUGF2eTJQNDUxWkhKX2xBREhSMEVJbTBXcDNOUi00MzFwbDJ0dm1pbkJaZk9xbEo0NUJXSVJjeUFncXN4SVRjS25vRkJQbThOV19DQnVVVEdfRWxydjg4d3NyRW5OR3I2U0owaTE2MkRsUlBpV3dRWjU0ZHFWQ1gxVUt4elc4YzhXMm8zN3JLN1A3cTRWUDZJY0JFbVp2MEFPYmNKTWhqRmhqNXlhbzUySzhYWTZxV29CMjhfM3lR0gH8AUFVX3lxTE9IbGQ0eVF5LVJFdTAtY003anN3RHlmUlVkRFdOMUo4X25wX3hDaXdLVjNTeEVHajczamtwUFM2THp4UmRNUnlZUzM5MkY5NWFsUGVBeVdWeWxGMGpmNHpMUmswYlYzb2ZxQ08tY2M1ZEMtWlM1dndCTUlHbHd4Mmt1b0FZcmxJTUFLQjJrVlZzMWJCTWtsLUxvenFHbkwwb2ViN1RCdC04M2haRm16czdHdS1pODZoQnpLNW9zam9hUGM3S0cxT0xyZjExOWRqYUxrc3QxVkxjY0IxblFTWHh0S3dYTm1EdlJ1UmJKbmQyRG9HWlVseHNhQ3pJcg?oc=5",
@@ -6445,58 +6497,6 @@
     "lat": -19.6036,
     "lng": -46.93905,
     "hora": "Há 10h",
-    "recente": false
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-11-28",
-    "titulo": "Incêndio atinge distribuidora em Contagem e destrói materiais armazenados - ncnews.com.br",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzByWGRvUEdYZ3RVZlVnTERxN3UyYmpDSS14NEZrLTVkVXdRY05jSmN6ZFp0cElUSlJ4NG90OTJ1czRBdjFmdkV1dkFvSHY5RDROYk9EQ3V6T2NqZkw3WkZJY2llN0ZIb2FjVThyVWJBczQtY3cxdC05bWgzT2NtWWtHZmdfY3EzZ3liREdUa0dYZHhmOXp1dzJHWjBGS0lHdHhhOGZHZ3l4OFU?oc=5",
-    "local": "Contagem",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.91091,
-    "lng": -44.08592,
-    "hora": "Há 21h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-11-29",
-    "titulo": "Chuva forte neste fim de semana mobiliza Bombeiros em resgate em Poços de Caldas e Juiz de Fora - Impactto News",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTNXT1FwaXAzZUtqQjI4VzJ1QTBoSU5CNHFuQjNKeGRrZ0dFcFdVaVFNRHlBQVFZY0I4QU1wSVhqbGI0SWtwbWppUnZ2dzYybE9FamYzNHhCTGFDZzJ1MUhmQjM0dEVxdUprUkw1T2kzUUtVVi1yS05RbEVpU0pTTTBNUEFibFZ1bk4xaUVpSDg2RnRZSGFSR3lsRG5aMkxvVTlhSkg1LW5Hcmh1SXhEdjFzQklLQUQ5a3lLa0RQZ294V0VPLXdqV0xvQkZfREY4R1YyNjhn?oc=5",
-    "local": "Juiz de Fora",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -21.76354,
-    "lng": -43.34919,
-    "hora": "Há 29 min",
-    "recente": true
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-06-26",
-    "titulo": "Bombeiros de Minas integram força-tarefa em operação de busca e salvamento na Venezuela - Diário de Uberlândia",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS2Z4RmxBNnBaNEdZZHBTS01qSkVtdlZ6cEtIRE10N1N0ck55V0xhRTROd0xSa1hfSXZmSXJ1TVMxTm54bUM2LUR0akxzZ1lFZlFaVHpCTkVjT0ExQkZHcTFjOU5sVEhZZVpTWGQ4VG9MNE81Slp4czNDUU1qQUpBclYtWjgzdmJJcFQ3UHl3cENMVG5BMWNqNURhN2hSVktXRFkwVkhrdzBmcmFoWno2bDJxR1ZJZHpMLUtqQ1l0d3hRRmVYZnlENXB4SQ?oc=5",
-    "local": "Uberlândia",
-    "categoria": "aquatico",
-    "categoria_label": "🌊 Emergência Aquática",
-    "lat": -18.91636,
-    "lng": -48.27542,
-    "hora": "26/06 04:00",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2020-11-30",
-    "titulo": "Bombeiros alertam para sinais de desabamento no período chuvoso - Agência Minas",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0ZRTFppc25YU0MxN2VJcFh2S1lEYUJra2RCUFV3TGNMWXdfbU52NVZZenluT0RpMTlSR3Z0MVZWVm40VXZ5eklNOHBxMlk4Tzgtc3Y3cTJfd2dWOVo3ZzJUVUdMUmdNdTVkMFpsTGk4NzFJejk3eF9WUUFOelphNVpRSDg3ZTZtYzhNd210WFRTRzNLd0FveWJxMzBqTFBFYU5CSFF0R1JmN3c5TllZTzlUVQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92247,
-    "lng": -43.94602,
-    "hora": "30/11 05:00",
     "recente": false
   }
 ]
