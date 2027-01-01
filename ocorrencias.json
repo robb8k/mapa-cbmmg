@@ -1,6 +1,45 @@
 [
   {
     "id": 501,
+    "data_dia": "2027-01-01",
+    "titulo": "Em 27 dias, bombeiros registram 40 mortes por afogamento em Minas Gerais - O Tempo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFJQMnpTSjFtdTZvMF9JM0UxYXZjTVpQNWhNdDZTZG14WE13TTVaWFFKcjlsM0ltaUk5ZXJ6a0lwZGFKVGtNdlljRGdjOE9PY2NjYk9lSkN2U2JFTGRZZEdnMVBqR1BJM0hpZ3pIOFdQRjRYckRWcGtxT25ETVQ1RlY5a2VyLVhlRXV4MjNfT3J2UmRLbnFnSFhPQ0JEREJHQnNvSU1rVGNzakZvdDJMaS1Cemw?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -19.92782,
+    "lng": -43.93207,
+    "hora": "Há 3h",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2027-01-01",
+    "titulo": "Acidente entre dois carros deixa 3 mortos e quatro feridos na BR-040, em MG - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlpMWkU0TVVkczVIVGxCQ0NKZDd2RFZyek5HSVUxb1lFdTFEZkxMejdoWkZTVktEVy1kU1dDTTByaWc3V2lHU0d1clMxbGlHdndiTnA4c192UVFWRlR1RGRLbjVINENsNENka2tBcU10VHJiVnZoRmV2S1FETlJvWG9lMWFUdE93SEs4c3N4cFYtYmRXYlpwSDl5VUdsWENUNHFsTm9UYzdFYUw5ZDFkdGZPTXY?oc=5",
+    "local": "Trecho BR-040",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -17.19811,
+    "lng": -46.90799,
+    "hora": "Há 1h",
+    "recente": true
+  },
+  {
+    "id": 503,
+    "data_dia": "2027-01-01",
+    "titulo": "Homem desaparece em lagoa de Nova Lima após cair de caiaque; bombeiros retomam buscas - BHAZ",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd0FXdERiNk1RS0pWLWlRaVkzeWlBbzJIdG5CdHhwSEJYU29Wa3RORjhadDd1U3JLU01BaEpacV8tczA3dXpyelNjTm1acy1XU1ZPcm9vaVdHV2xMWnRCcmNhOHVXSk1HWUl3dnMtM3pSOXVKSHJ3OEdyUzhWTk5kdjJNWldlZHEybFBhLTVXOTVPcmJUOHBmSG53dlA0Wl96bUtadGVvN3JWWDNRTU9qYldHR285YmFIWHU3ZVZMdVFvTGs5YVE?oc=5",
+    "local": "Nova Lima",
+    "categoria": "aquatico",
+    "categoria_label": "🌊 Emergência Aquática",
+    "lat": -20.07589,
+    "lng": -43.91383,
+    "hora": "Há 5h",
+    "recente": false
+  },
+  {
+    "id": 501,
     "data_dia": "2026-12-31",
     "titulo": "Um incêndio em uma residência mobilizou o Corpo de Bombeiros na noite de quarta-feira (30), em Ouro Preto, na Região Central de Minas Gerais. A ocorrência foi registrada por volta das 19h30, na Rua Escadaria Adjalme Vilas Boas, próximo à Igreja Santa - Instagram",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycHRpX3ByU282Q2JueFk4bEVObzdSMVlTT1R5SUk4ZVI0OXBDcFZJYzJxTEF2bkhMTk1CUmRvUjNCTUMtVDZ3MDVuYUYwaVVFVVE?oc=5",
@@ -6458,45 +6497,6 @@
     "lat": -20.46375,
     "lng": -45.42879,
     "hora": "Há 14h",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2021-12-25",
-    "titulo": "Bombeiros de MG são enviados para ajudar nas buscas e salvamentos de atingidos pelas chuvas na Bahia - G1",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYm5GaVpjNUI5c05RZzNRMEx0QWxYUy1vR3YwYW1YaVFNS3o2SVNDV0VwNXFrX0JaQTZzLU9FNW1OSVhSZ3Q5c3lseG53TUU4MWhBN04zMjFaVkJOb1lKcHN3Sm83RUt1d2N6U2NHWERleThPVGlyWVVFNDU1RWtpR09rVDRmXzBsME9iWkVDbXJYNVhWOW5ael96VFlNS29hNXdRUThoaDVGY0tvV3ZjalRvc0F6ZGlvVXdDSjhEZVdzcXJXRHJSeWhzVzRudW5GdWpXYXk4NVVKdnY0b2hMUmd3TV8yXzNJVDFGNkxPN1VkclhV0gGDAkFVX3lxTE9SUmZ0OEZQNVRaY1NQYWpmcmh3MDFwclBXZndJYklwaER2TjJ5d09jZVhSMC1ZYTAxZXlINWlHV1RLSElSckNFVWZzNVpyWE10dEV2bzlOVnVfeXA4QlUtQjV6MFNyaTE0RkM0SU82Tk82MTRNREwyN2ZrWHI0Ni1mRV80WE1yS3c5MW1uWnhVQXRpZG05SnJFLTQ5aS1kckJZNThRQUhRQ1RRaW83WTVqTVJDamZXbVRPeUVsUVlmVEh4RmdpWkwxU1pfQ3NjOEVCeVVhNUpUNU5ZdTBmMHBRVTcyclBmWGx4dmI2ZnJFbWw0b0JYTWRNTW9BVDB3MnU5R28?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.92335,
-    "lng": -43.94806,
-    "hora": "25/12 05:00",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-29",
-    "titulo": "Incêndio destrói Chevrolet Kadett em Lagoa da Prata - Últimas Notícias",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3VyS2pyc3ZJUmF5R2NfaF9zNlp3dXROTjJ6OU9fUjdwWUQyeFpPVU5QVFczb0NfYWVyMFVzX3Uyei1qWVpiUk11TWFXblhUejRqeDdvT1BVT3dFQVd2bTBFc2swOWU2bDRpQnBDNFZZazNDS3R1U0MxQlpzcjNCdTBGSkYweGd0elVaTThGdUM3YjhjWkE?oc=5",
-    "local": "Lagoa",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -20.97869,
-    "lng": -45.5066,
-    "hora": "Há 9h",
-    "recente": false
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-29",
-    "titulo": "Motociclista fica ferido após atropelar pedestre em Araxá/MG - TV KZ",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDFxMTdaREpVMkpoMXhCUnA2dk5jRG1qUjRBVjJSc1BzWlpiRklWVFpON0JhUkY4R3E3SEs2MFNMeUxYQWVvT1pMOUFuM19nOHVQY3lsdkwtQkJrOTFyX3FFaENzX241bWVVYk82eENJcTZPV1I3cmxxVExMc0ExWFpJZUVKeTlGcXFFTVRfcmwyaFVTNC1nOFZvd0NNY3JVdmM1ci1R?oc=5",
-    "local": "Araxá",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -19.6036,
-    "lng": -46.93905,
-    "hora": "Há 10h",
     "recente": false
   }
 ]
