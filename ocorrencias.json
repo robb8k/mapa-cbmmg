@@ -2,6 +2,45 @@
   {
     "id": 501,
     "data_dia": "2027-01-01",
+    "titulo": "Fogão e ferro de passar causam incêndios em residências de MG no Réveillon - Metrópoles",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmVsQTUwSVo3c0g5eEpCa2VaNkJsdWFOUC0wSEdMTC03ZjdrNUtDQnA2eTdVWGVQbHlxNGRwTFd2Y2NjVXIxNTYweDVuZzZfYndEaG1rM0RpdEcwUkotWEZqWGw2UndxT2FtdTV1ZlBZOWxVZmk3aUhhY2ExU2FVU29vZDg5cW1uY1ZaZk9BSEdxb2R1allvNXVNMEtwTURfbGR3eHFHU0NQVnQzS1h3Qm1zRk4?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "incendio",
+    "categoria_label": "🔥 Incêndio",
+    "lat": -19.93099,
+    "lng": -43.93423,
+    "hora": "Há 14h",
+    "recente": false
+  },
+  {
+    "id": 502,
+    "data_dia": "2027-01-01",
+    "titulo": "Acidente na BR-040 deixa três mortos e quatro feridos em Minas - Estado de Minas",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcE9uMUtabzVSdVEtQnh2bDFHdEFBUmMxNF9YY3dnSHZ2NTdRUjh0aFR5WmgxUlcydnFMTGF6NDllamdhTElyYlVVcmdCZHpGVDExQzdpekNSbUdfSHYtdHpWMlNTdWxLY1RlV3REM08xUkdTWTBiajdGdGhDWkFBX0Y0bjlNdm83YTIyVmVWR29tZEd4dENvUV94ZUJUYUt1cGxYbW1Jd1dNd2pWamlOWnBn0gG3AUFVX3lxTE9uOFZsTjEyTFVmV0VOTV80aHlmVXBEUmdFX0p2ZGdIY3E0VDIwSjZSWHhnenNSWlVHQUdxdGdFano5V1JSU0ljdnhtMFFhQXlLcVR4ZUVRcXRrM2VFellRLVlDekY1OFpxQTY5S2xFa1Fxb2lmelEtS2N2U3hfYjlOUlhtQlZyWXdLSWRidUtCb01adWNDSHhQVTFoLV90eXozVFJ6QjhULTdfTG1Da2RWZUJSckVTYw?oc=5",
+    "local": "Trecho BR-040",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -17.20178,
+    "lng": -46.90787,
+    "hora": "Há 12h",
+    "recente": false
+  },
+  {
+    "id": 503,
+    "data_dia": "2026-10-08",
+    "titulo": "Equipe brasileira conclui participação nos trabalhos de busca e resgate na Venezuela - Corpo de Bombeiros Militar de Minas Gerais",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWXpfcnRZVFNEUUhkS09GQXo0TExUa2xoeXRlWHcweWlWVHpMbVAwcUE0ejA5ZU1TMEh6U21tM0NKZUJkYjdaLVpRcFUtVzNGWll4WF9UVEFJNVkxcFVuVWFkdU9RQWxNQnljMWg5RVVJdTUxbUlhSjIyWl8tZ2RKaHZySUNobjcyOW1zcWRXbWpNeGYwV1AzQlozal82UzNPeVBTSHdpbEtWekJZRWZ3bGhkcjA4cXc?oc=5",
+    "local": "Minas Gerais",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -19.92632,
+    "lng": -43.93512,
+    "hora": "08/10 21:11",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2027-01-01",
     "titulo": "Jovem fica gravemente ferido após carro bater em carreta na BR-262, na Zona da Mata - BHAZ",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDJ6SndiRXB1RzVBaXoyeXNkX3BURmIwblZ1MWpyMzVvS19nbDctYXhMTlBMeGJMQ182eXpvODBTS3pYbWJfakk4dng4eWp6UHpGMWN1QmVGeGZXTWY2a2F4M1M1dkZ4VXNodjdKbWRVMFR6REI4dGVNa3NqaWJZc3lKNElMMmlhQmFlRmR1QVhUaDlYVmtJMXRiVzFJaFJ4Y09xRVpvYUlkTEJvUlhhNnQ3U1AzXzdZOUhmYURtaHZJbkU?oc=5",
     "local": "Trecho BR-262",
@@ -6459,44 +6498,5 @@
     "lng": -43.94584,
     "hora": "21/10 04:00",
     "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2026-05-04",
-    "titulo": "Acidente de avião mata dois e fere três em Belo Horizonte - Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHdkMF9OS2FfVGViZlEwUFBQcVhnM1lRQ1RtU3JVbGs2d3QtY2k4THNIT2tSQW9kc2hGaTJZZHY1VWE1dTBnQWo1REp3M1hRbElydEFfaGhhRmwyaC0xdl9GcUNjaFpmeGtGeTNCWG1mRkFiYVJVSlVIN1lLRTRiVXctWUhvbENpX09oMWhGMmptUVp4NXVKSk9ZYlJwekhCeE14aFd6MTNld1pSQjloczBjTzhkNmNjQ0lIYXB5LUFCTEFTSDhLSlBwb0k?oc=5",
-    "local": "Belo Horizonte",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -19.9206,
-    "lng": -43.9422,
-    "hora": "04/05 04:00",
-    "recente": false
-  },
-  {
-    "id": 501,
-    "data_dia": "2015-09-29",
-    "titulo": "Bombeiros combatem incêndio na Prefeitura de Santa Luzia pelo 5º dia - G1",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3drVVpGYTMyU0VWT05NRmhRSElFNjFPNnNaWkRXanRUUEFlZ28tRjZCWFNtU2pNcDJZMkFUYUJiRGFkMzZ1akNIYldJWFBOa01ZRmcxR2NwcHEwTnFEUEw2eV80Z1RVbTZyUGJBQUpXa3dEWUp1YlpBSHFlT3A3aTJZTXFJcU1kYUw2TkxRQWJ3R3dsMk93bTdmOFFfcVZZZFB6UDFnNjktYldTRUY0S2FOMmw0aXN6SWZuUUtXNA?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "incendio",
-    "categoria_label": "🔥 Incêndio",
-    "lat": -19.9255,
-    "lng": -43.94511,
-    "hora": "29/09 04:00",
-    "recente": false
-  },
-  {
-    "id": 502,
-    "data_dia": "2026-11-29",
-    "titulo": "Temporal causa desabamento, alagamentos e resgates de moradores em Juiz de Fora - BH 24 Horas",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3JzdmJxTFdmOXZ5NGlHRWg1eGtpTFlsaHFqbkVKLWxnTzdUUjlJU0hKQWdWNVJzSTdSME5TbWlNUGZxckZnbDhlOXAyLTd2VHNjMnRWMzdtZV9YWndqVnROcEM2QXpzZkgxWnQ0ZlJ5dDdVSDdta2NLcnk1NDhOa3AtZk1kUkgzQXpBekFfcTJTcW5HcnNkd0Zlb1ctTGR1RlczelhidUsxUGRiRW5FZ2M0S2lIUkx2?oc=5",
-    "local": "Juiz de Fora",
-    "categoria": "geral",
-    "categoria_label": "⚠️ Emergência Geral",
-    "lat": -21.76363,
-    "lng": -43.34847,
-    "hora": "Há 2h",
-    "recente": true
   }
 ]
