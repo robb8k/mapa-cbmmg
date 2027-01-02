@@ -2,6 +2,32 @@
   {
     "id": 501,
     "data_dia": "2027-01-01",
+    "titulo": "Jovem fica gravemente ferido após carro bater em carreta na BR-262, na Zona da Mata - BHAZ",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVDJ6SndiRXB1RzVBaXoyeXNkX3BURmIwblZ1MWpyMzVvS19nbDctYXhMTlBMeGJMQ182eXpvODBTS3pYbWJfakk4dng4eWp6UHpGMWN1QmVGeGZXTWY2a2F4M1M1dkZ4VXNodjdKbWRVMFR6REI4dGVNa3NqaWJZc3lKNElMMmlhQmFlRmR1QVhUaDlYVmtJMXRiVzFJaFJ4Y09xRVpvYUlkTEJvUlhhNnQ3U1AzXzdZOUhmYURtaHZJbkU?oc=5",
+    "local": "Trecho BR-262",
+    "categoria": "acidente",
+    "categoria_label": "🚗 Acidente / Trânsito",
+    "lat": -19.85449,
+    "lng": -43.90086,
+    "hora": "Há 2h",
+    "recente": true
+  },
+  {
+    "id": 502,
+    "data_dia": "2026-12-13",
+    "titulo": "Um homem de 24 anos, natural de Mariana, morreu afogado na tarde de sábado (12) enquanto fazia uma atividade aquática recreativa na Cachoeira do Castelinho, no distrito de Chapada, em Ouro Preto, na região Central de Minas. O Corpo de Bombeiros ( - Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBcXBMVld0cGZlSDRId3liQTVOYkNtZ3VXNU1Kc2wtTWMtdDhHQXFXZWxUcTBJN1RyaVR2MkpnU2FuOU1UWmpDQ3lCbGphLUl2SFE?oc=5",
+    "local": "Ouro Preto",
+    "categoria": "geral",
+    "categoria_label": "⚠️ Emergência Geral",
+    "lat": -20.39394,
+    "lng": -43.70142,
+    "hora": "13/12 05:00",
+    "recente": false
+  },
+  {
+    "id": 501,
+    "data_dia": "2027-01-01",
     "titulo": "Em 27 dias, bombeiros registram 40 mortes por afogamento em Minas Gerais - O Tempo",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFJQMnpTSjFtdTZvMF9JM0UxYXZjTVpQNWhNdDZTZG14WE13TTVaWFFKcjlsM0ltaUk5ZXJ6a0lwZGFKVGtNdlljRGdjOE9PY2NjYk9lSkN2U2JFTGRZZEdnMVBqR1BJM0hpZ3pIOFdQRjRYckRWcGtxT25ETVQ1RlY5a2VyLVhlRXV4MjNfT3J2UmRLbnFnSFhPQ0JEREJHQnNvSU1rVGNzakZvdDJMaS1Cemw?oc=5",
     "local": "Minas Gerais",
@@ -6472,31 +6498,5 @@
     "lng": -43.34847,
     "hora": "Há 2h",
     "recente": true
-  },
-  {
-    "id": 503,
-    "data_dia": "2026-11-29",
-    "titulo": "Homem morre após carro cair em lagoa na zona rural de Sardoá, em Minas Gerais - BH 24 Horas",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0Rkd2pONXM4SWJIRWV1ZEtCRnppOWRtWXBHczZtdlhJeVBaVThMRzhaVkN3dmV6eFctc293amFXNnhhcFVsZEdUNGkwOEk5YW9XaEh1MExPUHh5c1lDZUNDSnVYU29ZVFB4aUtEaW4tNXVlY0xYX1hUNGgzdEItdmNCQzYyQWhHUGJfMEhRc0N2WnBfVVJLZGZDWDBWb0hKTi10TWx1dE9DTk9udjlHbGlVOWxpUQ?oc=5",
-    "local": "Minas Gerais",
-    "categoria": "aquatico",
-    "categoria_label": "🌊 Emergência Aquática",
-    "lat": -19.91989,
-    "lng": -43.94717,
-    "hora": "Há 3h",
-    "recente": true
-  },
-  {
-    "id": 504,
-    "data_dia": "2026-11-29",
-    "titulo": "Colisão entre duas motocicletas deixa homem ferido em Formiga - Portal MPA",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDJaSHMwdUtlTzNfRm5xM0QxdlZ4bERsTTJOclhuZktlQmxFcWw1VWxoa25qZHJMemVzalRrM3NsN3dvel9GWHpRb3ZSTGVNbUgyVVJlUXZsS3RZTWs2UDMyVmhFVGhhRlh4VEVOUUhzR09xWnV2TlJtOV9FSWt6Umg2YWJEc1Y3SjM1VzhsdFAzYUFJdEVueXVPeUZkS19rS0g0?oc=5",
-    "local": "Formiga",
-    "categoria": "acidente",
-    "categoria_label": "🚗 Acidente / Trânsito",
-    "lat": -20.46375,
-    "lng": -45.42879,
-    "hora": "Há 14h",
-    "recente": false
   }
 ]
